@@ -147,7 +147,12 @@ pruefe(set(sorten) == set(HM), 'Sortenliste')
 for s in CFG['sorten']:
     n = s['name']; datei = 'pallets/%s.xml' % n[3:].lower()
     pruefe(s['hud'] in HUD, n, 'HUD-Bild nicht im Grundspiel:', s['hud'])
-    pruefe(max(s.get('monate', [1])) / min(s.get('monate', [1])) <= 1.15 + 1e-9, n, 'Monatsspanne')
+    # Saisonkurve: jede Ware hat eine, der Jahresdurchschnitt bleibt wie in 1.0.0, die Spanne bleibt in der des Grundspiels (Stoff 0,77 bis 1,29)
+    m = s.get('monate', []); vorher = {'HM_FARMBASKET': 12.08, 'HM_FARMBEER': 12.24, 'HM_SPIRIT': 12.10, 'HM_WINE': 12.10, 'HM_PELLETS': 12.60}.get(n, 12)
+    pruefe(len(m) == 12 and max(m) - min(m) >= 0.15, n, 'keine sichtbare Saisonkurve')
+    pruefe(abs(sum(m) - vorher) < 1e-6, n, 'Jahresdurchschnitt', sum(m))
+    pruefe(max(m) / min(m) <= 1.29 / 0.74, n, 'Monatsspanne')
+    pruefe([(int(x.get('period')), float(x.get('value'))) for x in sorten[n].iter('factor')] == list(enumerate(m, 1)), n, 'Kurve nicht in fillTypes.xml')
     f = sorten[n]
     pruefe(f.get('isPalletType') == 'true' and f.get('showOnPriceTable') == 'true', n, 'Merker')
     pruefe(float(f.find('economy').get('pricePerLiter')) == s['preis'], n, 'Preis')
@@ -171,7 +176,7 @@ pruefe(set(HM) <= braucht, 'Sorten ohne Rezept:', set(HM) - braucht)
 
 # 5. modDesc
 md = lies('modDesc.xml')
-pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.0.0.0', 'Version')
+pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.0.1.0', 'Version')
 pruefe([d.text for d in md.findall('dependencies/dependency')] == ['FS25_ServerRules'], 'Abhaengigkeit')
 items = [i.get('xmlFilename') for i in md.iter('storeItem')]
 pruefe(items == ['placeables/%s.xml' % g['id'] for g in CFG['gebaeude']] + ['pallets/%s.xml' % n[3:].lower() for n in HM], 'storeItems')
