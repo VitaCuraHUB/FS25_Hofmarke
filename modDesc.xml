@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="114">
+    <author>FS25_ServerRules contributors</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Farm brand</en>
+        <de>Hofmarke</de>
+    </title>
+    <description>
+        <en><![CDATA[Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.]]></en>
+        <de><![CDATA[Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.]]></de>
+    </description>
+    <iconFilename>icon_hofmarke.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="l10n/translation"/>
+    <dependencies>
+        <dependency>FS25_ServerRules</dependency>
+    </dependencies>
+    <fillTypes filename="fillTypes.xml"/>
+    <storeItems>
+        <storeItem xmlFilename="placeables/hofkueche.xml"/>
+        <storeItem xmlFilename="placeables/gartenkueche.xml"/>
+        <storeItem xmlFilename="placeables/packstube.xml"/>
+        <storeItem xmlFilename="placeables/webstube.xml"/>
+        <storeItem xmlFilename="placeables/reifekeller.xml"/>
+        <storeItem xmlFilename="placeables/futterkueche.xml"/>
+        <storeItem xmlFilename="placeables/hofbrauerei.xml"/>
+        <storeItem xmlFilename="placeables/hofladen.xml"/>
+        <storeItem xmlFilename="pallets/farmbasket.xml"/>
+        <storeItem xmlFilename="pallets/honeycake.xml"/>
+        <storeItem xmlFilename="pallets/woolblanket.xml"/>
+        <storeItem xmlFilename="pallets/cellarcheese.xml"/>
+        <storeItem xmlFilename="pallets/farmsnack.xml"/>
+        <storeItem xmlFilename="pallets/freshwhey.xml"/>
+        <storeItem xmlFilename="pallets/malt.xml"/>
+        <storeItem xmlFilename="pallets/farmbeer.xml"/>
+        <storeItem xmlFilename="pallets/spirit.xml"/>
+        <storeItem xmlFilename="pallets/wine.xml"/>
+        <storeItem xmlFilename="pallets/smokedfish.xml"/>
+        <storeItem xmlFilename="pallets/crate.xml"/>
+        <storeItem xmlFilename="pallets/woodtoy.xml"/>
+        <storeItem xmlFilename="pallets/pellets.xml"/>
+    </storeItems>
+</modDesc>

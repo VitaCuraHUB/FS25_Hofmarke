@@ -1,0 +1,607 @@
+{
+ "mod": {
+  "version": "1.0.0.0",
+  "de": "Hofmarke",
+  "en": "Farm brand",
+  "de_text": "Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.",
+  "en_text": "Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.",
+  "braucht": [
+   "FS25_ServerRules"
+  ]
+ },
+ "marke": "HOFMARKE",
+ "gebaeude": [
+  {
+   "id": "hofkueche",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/bakery/bakery.xml",
+   "preis": 45000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Hofküche",
+   "en": "Farm kitchen",
+   "de_text": "Backt Kuchen, belegt Brote und macht Knabberzeug aus eurer Ernte. Bringt Mehl, Eier und Gemüse; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Bake cakes, make sandwiches and snacks from your harvest. Bring flour, eggs and vegetables; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "WHEAT CARROT POTATO ROADSALT"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "FLOUR EGG HONEY BUTTER BREAD CHEESE CANOLA_OIL"
+    ]
+   ]
+  },
+  {
+   "id": "gartenkueche",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/cannedPackagedFactory/cannedPackagedFactory.xml",
+   "preis": 42000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Gartenküche",
+   "en": "Garden kitchen",
+   "de_text": "Kocht Suppen, Salate und Fertiges aus eurem Gemüse. Kippt Wurzelgemüse ab; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Cook soups, salads and ready meals from your vegetables. Tip in root crops; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "CARROT PARSNIP BEETROOT POTATO"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "OYSTER BUTTER SPRING_ONION"
+    ]
+   ]
+  },
+  {
+   "id": "packstube",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/tailorShop/tailorShop.xml",
+   "preis": 30000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Packstube",
+   "en": "Packing room",
+   "de_text": "Packt eure Hofprodukte in schöne Körbe und Kisten. Stellt die Paletten hin; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Pack your farm products into fine baskets and crates. Drop off the pallets; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "FLOUR EGG HONEY HM_FARMSNACK CHEESE HM_CELLARCHEESE HM_FARMBEER HM_HONEYCAKE HM_CRATE CEREAL MILK_BOTTLED BUFFALOMOZZARELLA BREAD HM_SMOKEDFISH BUTTER HM_WINE RAISINS HM_WOODTOY"
+    ]
+   ]
+  },
+  {
+   "id": "webstube",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/spinnery/spinnery.xml",
+   "preis": 40000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Webstube",
+   "en": "Weaving room",
+   "de_text": "Webt aus Wolle, Stoff und Stroh Decken, Kleidung und Seile. Bringt Paletten oder Ballen; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Weave blankets, clothes and rope from wool, fabric and straw. Bring pallets or bales; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "FABRIC WOOL COTTON BOARDS"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.baleTrigger#fillTypes",
+     "STRAW COTTON WOOL"
+    ]
+   ]
+  },
+  {
+   "id": "reifekeller",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/dairy/dairy.xml",
+   "preis": 45000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Reifekeller",
+   "en": "Maturing cellar",
+   "de_text": "Lasst Käse und Wein in Ruhe reifen, bis sie richtig gut sind. Stellt die Ware hinein; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Let cheese and wine mature until they are really good. Put your goods inside; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "ROADSALT"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "CHEESE GRAPEJUICE BARREL RAISINS"
+    ]
+   ]
+  },
+  {
+   "id": "futterkueche",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/mapEU/carpenter/carpenter.xml",
+   "preis": 42000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Futterküche",
+   "en": "Feed kitchen",
+   "de_text": "Mischt Futter und Saatgut aus eurem Getreide. Kippt Körner ab; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Mix feed and seeds from your grain. Tip in kernels; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "BARLEY SORGHUM SUNFLOWER SOYBEAN PEA OAT"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "HM_FRESHWHEY"
+    ],
+    [
+     "placeable.productionPoint.loadingStation.loadTrigger#fillTypes",
+     "PIGFOOD SEEDS"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.woodTrigger#fillTypes",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "hofbrauerei",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/mapEU/preservedFoodFactory/preservedFoodFactoryPlaceable.xml",
+   "preis": 95000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Hofbrauerei und Brennerei",
+   "en": "Brewery and distillery",
+   "de_text": "Braut Bier und brennt Feines aus Korn, Kartoffeln und Obst. Kippt ab, holt volle Fässer; laufende Rezepte teilen sich die Zeit.",
+   "en_text": "Brew beer and distil fine spirits from grain, potatoes and fruit. Tip it in, collect full kegs; running recipes share the time.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "BARLEY WOODCHIPS SORGHUM WATER WHEAT POTATO SUGARBEET SUGARCANE GRAPE"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "HM_MALT HONEY BARREL"
+    ]
+   ]
+  },
+  {
+   "id": "hofladen",
+   "typ": "sellingStation",
+   "basis": "$data/placeables/brandless/farmerKioskBig/farmerKioskBig.xml",
+   "preis": 60000,
+   "kategorie": "sellingPoints",
+   "reiter": "sellingPoints",
+   "de": "Hofladen",
+   "en": "Farm shop",
+   "de_text": "Verkauft eure Hofprodukte direkt am Hof. Paletten abstellen, und für Spezialitäten gibt es etwas mehr.",
+   "en_text": "Sell your farm products right at home. Drop off pallets and get a bit more for your specialities.",
+   "setze": [
+    [
+     "placeable.sellingStation.fillType(0)#name",
+     "HM_FARMBASKET"
+    ],
+    [
+     "placeable.sellingStation.fillType(0)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(0)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(1)#name",
+     "HM_HONEYCAKE"
+    ],
+    [
+     "placeable.sellingStation.fillType(1)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(1)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(2)#name",
+     "HM_WOOLBLANKET"
+    ],
+    [
+     "placeable.sellingStation.fillType(2)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(2)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(3)#name",
+     "HM_CELLARCHEESE"
+    ],
+    [
+     "placeable.sellingStation.fillType(3)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(3)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(4)#name",
+     "HM_FARMSNACK"
+    ],
+    [
+     "placeable.sellingStation.fillType(4)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(4)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(5)#name",
+     "HM_FRESHWHEY"
+    ],
+    [
+     "placeable.sellingStation.fillType(5)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(5)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(6)#name",
+     "HM_MALT"
+    ],
+    [
+     "placeable.sellingStation.fillType(6)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(6)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(7)#name",
+     "HM_FARMBEER"
+    ],
+    [
+     "placeable.sellingStation.fillType(7)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(7)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(8)#name",
+     "HM_SPIRIT"
+    ],
+    [
+     "placeable.sellingStation.fillType(8)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(8)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(9)#name",
+     "HM_WINE"
+    ],
+    [
+     "placeable.sellingStation.fillType(9)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(9)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(10)#name",
+     "HM_SMOKEDFISH"
+    ],
+    [
+     "placeable.sellingStation.fillType(10)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(10)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(11)#name",
+     "HM_CRATE"
+    ],
+    [
+     "placeable.sellingStation.fillType(11)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(11)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(12)#name",
+     "HM_WOODTOY"
+    ],
+    [
+     "placeable.sellingStation.fillType(12)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(12)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(13)#name",
+     "HM_PELLETS"
+    ],
+    [
+     "placeable.sellingStation.fillType(13)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(13)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(14)#name",
+     "AGEGOATCHEESE"
+    ],
+    [
+     "placeable.sellingStation.fillType(14)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(14)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.fillType(15)#name",
+     "GORGONZOLA"
+    ],
+    [
+     "placeable.sellingStation.fillType(15)#priceScale",
+     "1.125"
+    ],
+    [
+     "placeable.sellingStation.fillType(15)#supportsGreatDemand",
+     "false"
+    ],
+    [
+     "placeable.sellingStation.unloadTrigger#fillTypeCategories",
+     "SELLINGSTATION_PRODUCTSFOOD SELLINGSTATION_PRODUCTS"
+    ],
+    [
+     "placeable.sellingStation.unloadTrigger#fillTypes",
+     "FISH FIREWOOD CANOLAMEAL CORNGLUTENMEAL CHARCOAL HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS"
+    ],
+    [
+     "placeable.sellingStation.palletTrigger#fillTypeCategories",
+     "SELLINGSTATION_PRODUCTSFOOD SELLINGSTATION_PRODUCTS"
+    ],
+    [
+     "placeable.sellingStation.palletTrigger#fillTypes",
+     "FISH FIREWOOD CANOLAMEAL CORNGLUTENMEAL CHARCOAL HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS"
+    ]
+   ]
+  }
+ ],
+ "sorten": [
+  {
+   "name": "HM_FARMBASKET",
+   "de": "Hofkorb",
+   "en": "Farm basket",
+   "masse": 0.25,
+   "preis": 9.0,
+   "palette": "$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_bread.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",
+   "monate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.08,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "HM_HONEYCAKE",
+   "de": "Honigkuchen",
+   "en": "Honey cake",
+   "masse": 0.85,
+   "preis": 2.5,
+   "palette": "$data/objects/pallets/cakePallet/cakePallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_cake.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_WOOLBLANKET",
+   "de": "Wolldecke",
+   "en": "Wool blanket",
+   "masse": 0.3,
+   "preis": 7.4,
+   "palette": "$data/objects/pallets/clothesBoxPallet/clothesBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_clothes.png",
+   "kategorie": "SELLINGSTATION_PRODUCTS PRODUCT"
+  },
+  {
+   "name": "HM_CELLARCHEESE",
+   "de": "Kellerkäse",
+   "en": "Cellar cheese",
+   "masse": 0.5,
+   "preis": 3.65,
+   "palette": "$data/objects/pallets/cheesePallet/cheesePallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_cheese.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_FARMSNACK",
+   "de": "Hofbrotzeit",
+   "en": "Farm snack board",
+   "masse": 0.25,
+   "preis": 3.15,
+   "palette": "$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_bread.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_FRESHWHEY",
+   "de": "Frische Molke",
+   "en": "Fresh whey",
+   "masse": 1.03,
+   "preis": 0.15,
+   "palette": "$data/objects/pallets/milkBottlesBoxPallet/milkBottlesBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_milkCow.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_MALT",
+   "de": "Braumalz",
+   "en": "Brewing malt",
+   "masse": 0.4,
+   "preis": 1.0,
+   "palette": "$data/objects/pallets/flourPallet/flourBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_flour.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_FARMBEER",
+   "de": "Hofbier",
+   "en": "Farm beer",
+   "masse": 0.17,
+   "preis": 1.3,
+   "palette": "$data/objects/pallets/barrelPallet/barrelPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_barrel.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",
+   "monate": [
+    1.0,
+    1.0,
+    1.0,
+    1.08,
+    1.08,
+    1.08,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "HM_SPIRIT",
+   "de": "Hofbrand",
+   "en": "Farm spirit",
+   "masse": 0.17,
+   "preis": 3.2,
+   "palette": "$data/objects/pallets/barrelPallet/barrelPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_barrel.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",
+   "monate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.1,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "HM_WINE",
+   "de": "Hofwein",
+   "en": "Farm wine",
+   "masse": 1.0,
+   "preis": 2.8,
+   "palette": "$data/objects/pallets/grapeJuicePallet/grapeJuicePallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_grapeJuice.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",
+   "monate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.1,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "HM_SMOKEDFISH",
+   "de": "Räucherfisch",
+   "en": "Smoked fish",
+   "masse": 0.25,
+   "preis": 2.4,
+   "palette": "$data/objects/pallets/bakeryBoxPallet/bakeryBoxPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_bread.png",
+   "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT"
+  },
+  {
+   "name": "HM_CRATE",
+   "de": "Spankiste",
+   "en": "Wooden crate",
+   "masse": 0.17,
+   "preis": 2.2,
+   "palette": "$data/objects/pallets/bucketPallet/bucketPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_bucket.png",
+   "kategorie": "SELLINGSTATION_PRODUCTS PRODUCT"
+  },
+  {
+   "name": "HM_WOODTOY",
+   "de": "Holzspielzeug",
+   "en": "Wooden toys",
+   "masse": 1.0,
+   "preis": 4.0,
+   "palette": "$data/objects/pallets/bucketPallet/bucketPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_furniture.png",
+   "kategorie": "SELLINGSTATION_PRODUCTS PRODUCT"
+  },
+  {
+   "name": "HM_PELLETS",
+   "de": "Pellets",
+   "en": "Fuel pellets",
+   "masse": 1.37,
+   "preis": 0.7,
+   "palette": "$data/objects/pallets/cementBagsPallet/cementBagsPallet.xml",
+   "hud": "$dataS/menu/hud/fillTypes/hud_fill_cement.png",
+   "kategorie": "SELLINGSTATION_PRODUCTS PRODUCT",
+   "monate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.15,
+    1.15,
+    1.15,
+    1.15
+   ]
+  }
+ ]
+}

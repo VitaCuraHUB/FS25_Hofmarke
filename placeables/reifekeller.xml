@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/brandless/productionPointsSmall/dairy/dairy.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_reifekeller"/>
+            <set path="placeable.storeData.price" value="45000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_reifekeller"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(9)"/>
+            <remove path="placeable.productionPoint.productions.production(8)"/>
+            <remove path="placeable.productionPoint.productions.production(7)"/>
+            <remove path="placeable.productionPoint.productions.production(6)"/>
+            <remove path="placeable.productionPoint.productions.production(5)"/>
+            <remove path="placeable.productionPoint.productions.production(4)"/>
+            <remove path="placeable.productionPoint.productions.production(3)"/>
+            <remove path="placeable.productionPoint.productions.production(2)"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(11)"/>
+            <remove path="placeable.productionPoint.storage.capacity(10)"/>
+            <remove path="placeable.productionPoint.storage.capacity(9)"/>
+            <remove path="placeable.productionPoint.storage.capacity(8)"/>
+            <remove path="placeable.productionPoint.storage.capacity(7)"/>
+            <remove path="placeable.productionPoint.storage.capacity(6)"/>
+            <remove path="placeable.productionPoint.storage.capacity(5)"/>
+            <remove path="placeable.productionPoint.storage.capacity(4)"/>
+            <remove path="placeable.productionPoint.storage.capacity(3)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="CHEESE"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="5500"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="HM_CELLARCHEESE"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="4500"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="ROADSALT"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="10000"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="GRAPEJUICE"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="BARREL"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="HM_WINE"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="7500"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="RAISINS"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="ROADSALT"/>
+            <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="CHEESE GRAPEJUICE BARREL RAISINS"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_kellerkaese_jung"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_kellerkaese_jung"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="0.74"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="17.6"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="CHEESE"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="HM_CELLARCHEESE"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="81.4"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_kellerkaese_lang"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_kellerkaese_lang"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="0.49"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="13.7"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="CHEESE"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#fillType" value="ROADSALT"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#amount" value="3"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="HM_CELLARCHEESE"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="96.1"/>
+            <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_wein_jung"/>
+            <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_wein_jung"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="0.41"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="18.8"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="GRAPEJUICE"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#fillType" value="BARREL"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#amount" value="5"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="HM_WINE"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="205"/>
+            <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_wein_auslese"/>
+            <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_wein_auslese"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="0.4"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="22.8"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="GRAPEJUICE"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#fillType" value="BARREL"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#amount" value="5"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#fillType" value="RAISINS"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#amount" value="50"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="HM_WINE"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="254.3"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_reifekeller</name>
+        <functions>
+            <function>$l10n_hm_function_reifekeller</function>
+        </functions>
+        <image>$data/placeables/brandless/productionPointsSmall/dairy/store_dairy.png</image>
+        <price>45000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

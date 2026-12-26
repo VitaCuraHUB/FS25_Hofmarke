@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map>
+    <fillTypes>
+        <fillType name="HM_FARMBASKET" title="$l10n_hm_fillType_farmbasket" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.25" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="9.0">
+                <factors>
+                    <factor period="1" value="1.0"/>
+                    <factor period="2" value="1.0"/>
+                    <factor period="3" value="1.0"/>
+                    <factor period="4" value="1.0"/>
+                    <factor period="5" value="1.0"/>
+                    <factor period="6" value="1.0"/>
+                    <factor period="7" value="1.0"/>
+                    <factor period="8" value="1.0"/>
+                    <factor period="9" value="1.0"/>
+                    <factor period="10" value="1.08"/>
+                    <factor period="11" value="1.0"/>
+                    <factor period="12" value="1.0"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_bread.png"/>
+            <pallet filename="pallets/farmbasket.xml"/>
+        </fillType>
+        <fillType name="HM_HONEYCAKE" title="$l10n_hm_fillType_honeycake" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.85" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="2.5">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_cake.png"/>
+            <pallet filename="pallets/honeycake.xml"/>
+        </fillType>
+        <fillType name="HM_WOOLBLANKET" title="$l10n_hm_fillType_woolblanket" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.3" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="7.4">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_clothes.png"/>
+            <pallet filename="pallets/woolblanket.xml"/>
+        </fillType>
+        <fillType name="HM_CELLARCHEESE" title="$l10n_hm_fillType_cellarcheese" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.5" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="3.65">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_cheese.png"/>
+            <pallet filename="pallets/cellarcheese.xml"/>
+        </fillType>
+        <fillType name="HM_FARMSNACK" title="$l10n_hm_fillType_farmsnack" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.25" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="3.15">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_bread.png"/>
+            <pallet filename="pallets/farmsnack.xml"/>
+        </fillType>
+        <fillType name="HM_FRESHWHEY" title="$l10n_hm_fillType_freshwhey" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.03" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="0.15">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_milkCow.png"/>
+            <pallet filename="pallets/freshwhey.xml"/>
+        </fillType>
+        <fillType name="HM_MALT" title="$l10n_hm_fillType_malt" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.4" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="1.0">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_flour.png"/>
+            <pallet filename="pallets/malt.xml"/>
+        </fillType>
+        <fillType name="HM_FARMBEER" title="$l10n_hm_fillType_farmbeer" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.17" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="1.3">
+                <factors>
+                    <factor period="1" value="1.0"/>
+                    <factor period="2" value="1.0"/>
+                    <factor period="3" value="1.0"/>
+                    <factor period="4" value="1.08"/>
+                    <factor period="5" value="1.08"/>
+                    <factor period="6" value="1.08"/>
+                    <factor period="7" value="1.0"/>
+                    <factor period="8" value="1.0"/>
+                    <factor period="9" value="1.0"/>
+                    <factor period="10" value="1.0"/>
+                    <factor period="11" value="1.0"/>
+                    <factor period="12" value="1.0"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_barrel.png"/>
+            <pallet filename="pallets/farmbeer.xml"/>
+        </fillType>
+        <fillType name="HM_SPIRIT" title="$l10n_hm_fillType_spirit" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.17" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="3.2">
+                <factors>
+                    <factor period="1" value="1.0"/>
+                    <factor period="2" value="1.0"/>
+                    <factor period="3" value="1.0"/>
+                    <factor period="4" value="1.0"/>
+                    <factor period="5" value="1.0"/>
+                    <factor period="6" value="1.0"/>
+                    <factor period="7" value="1.0"/>
+                    <factor period="8" value="1.0"/>
+                    <factor period="9" value="1.0"/>
+                    <factor period="10" value="1.1"/>
+                    <factor period="11" value="1.0"/>
+                    <factor period="12" value="1.0"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_barrel.png"/>
+            <pallet filename="pallets/spirit.xml"/>
+        </fillType>
+        <fillType name="HM_WINE" title="$l10n_hm_fillType_wine" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="2.8">
+                <factors>
+                    <factor period="1" value="1.0"/>
+                    <factor period="2" value="1.0"/>
+                    <factor period="3" value="1.0"/>
+                    <factor period="4" value="1.0"/>
+                    <factor period="5" value="1.0"/>
+                    <factor period="6" value="1.0"/>
+                    <factor period="7" value="1.0"/>
+                    <factor period="8" value="1.0"/>
+                    <factor period="9" value="1.0"/>
+                    <factor period="10" value="1.1"/>
+                    <factor period="11" value="1.0"/>
+                    <factor period="12" value="1.0"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_grapeJuice.png"/>
+            <pallet filename="pallets/wine.xml"/>
+        </fillType>
+        <fillType name="HM_SMOKEDFISH" title="$l10n_hm_fillType_smokedfish" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.25" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="2.4">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_bread.png"/>
+            <pallet filename="pallets/smokedfish.xml"/>
+        </fillType>
+        <fillType name="HM_CRATE" title="$l10n_hm_fillType_crate" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="0.17" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="2.2">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_bucket.png"/>
+            <pallet filename="pallets/crate.xml"/>
+        </fillType>
+        <fillType name="HM_WOODTOY" title="$l10n_hm_fillType_woodtoy" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.0" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="4.0">
+                <factors>
+                    <factor period="1" value="1"/>
+                    <factor period="2" value="1"/>
+                    <factor period="3" value="1"/>
+                    <factor period="4" value="1"/>
+                    <factor period="5" value="1"/>
+                    <factor period="6" value="1"/>
+                    <factor period="7" value="1"/>
+                    <factor period="8" value="1"/>
+                    <factor period="9" value="1"/>
+                    <factor period="10" value="1"/>
+                    <factor period="11" value="1"/>
+                    <factor period="12" value="1"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_furniture.png"/>
+            <pallet filename="pallets/woodtoy.xml"/>
+        </fillType>
+        <fillType name="HM_PELLETS" title="$l10n_hm_fillType_pellets" showOnPriceTable="true" isPalletType="true">
+            <physics massPerLiter="1.37" maxPhysicalSurfaceAngle="38"/>
+            <economy pricePerLiter="0.7">
+                <factors>
+                    <factor period="1" value="1.0"/>
+                    <factor period="2" value="1.0"/>
+                    <factor period="3" value="1.0"/>
+                    <factor period="4" value="1.0"/>
+                    <factor period="5" value="1.0"/>
+                    <factor period="6" value="1.0"/>
+                    <factor period="7" value="1.0"/>
+                    <factor period="8" value="1.0"/>
+                    <factor period="9" value="1.15"/>
+                    <factor period="10" value="1.15"/>
+                    <factor period="11" value="1.15"/>
+                    <factor period="12" value="1.15"/>
+                </factors>
+            </economy>
+            <image hud="$dataS/menu/hud/fillTypes/hud_fill_cement.png"/>
+            <pallet filename="pallets/pellets.xml"/>
+        </fillType>
+    </fillTypes>
+    <fillTypeCategories>
+        <fillTypeCategory name="PRODUCT">HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_PRODUCTS">HM_WOOLBLANKET HM_CRATE HM_WOODTOY HM_PELLETS</fillTypeCategory>
+        <fillTypeCategory name="SELLINGSTATION_PRODUCTSFOOD">HM_FARMBASKET HM_HONEYCAKE HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH</fillTypeCategory>
+    </fillTypeCategories>
+</map>

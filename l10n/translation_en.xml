@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="hm_building_futterkueche" text="Feed kitchen"/>
+        <text name="hm_building_gartenkueche" text="Garden kitchen"/>
+        <text name="hm_building_hofbrauerei" text="Brewery and distillery"/>
+        <text name="hm_building_hofkueche" text="Farm kitchen"/>
+        <text name="hm_building_hofladen" text="Farm shop"/>
+        <text name="hm_building_packstube" text="Packing room"/>
+        <text name="hm_building_reifekeller" text="Maturing cellar"/>
+        <text name="hm_building_webstube" text="Weaving room"/>
+        <text name="hm_fillType_cellarcheese" text="Cellar cheese"/>
+        <text name="hm_fillType_crate" text="Wooden crate"/>
+        <text name="hm_fillType_farmbasket" text="Farm basket"/>
+        <text name="hm_fillType_farmbeer" text="Farm beer"/>
+        <text name="hm_fillType_farmsnack" text="Farm snack board"/>
+        <text name="hm_fillType_freshwhey" text="Fresh whey"/>
+        <text name="hm_fillType_honeycake" text="Honey cake"/>
+        <text name="hm_fillType_malt" text="Brewing malt"/>
+        <text name="hm_fillType_pellets" text="Fuel pellets"/>
+        <text name="hm_fillType_smokedfish" text="Smoked fish"/>
+        <text name="hm_fillType_spirit" text="Farm spirit"/>
+        <text name="hm_fillType_wine" text="Farm wine"/>
+        <text name="hm_fillType_woodtoy" text="Wooden toys"/>
+        <text name="hm_fillType_woolblanket" text="Wool blanket"/>
+        <text name="hm_function_futterkueche" text="Mix feed and seeds from your grain. Tip in kernels; running recipes share the time."/>
+        <text name="hm_function_gartenkueche" text="Cook soups, salads and ready meals from your vegetables. Tip in root crops; running recipes share the time."/>
+        <text name="hm_function_hofbrauerei" text="Brew beer and distil fine spirits from grain, potatoes and fruit. Tip it in, collect full kegs; running recipes share the time."/>
+        <text name="hm_function_hofkueche" text="Bake cakes, make sandwiches and snacks from your harvest. Bring flour, eggs and vegetables; running recipes share the time."/>
+        <text name="hm_function_hofladen" text="Sell your farm products right at home. Drop off pallets and get a bit more for your specialities."/>
+        <text name="hm_function_packstube" text="Pack your farm products into fine baskets and crates. Drop off the pallets; running recipes share the time."/>
+        <text name="hm_function_reifekeller" text="Let cheese and wine mature until they are really good. Put your goods inside; running recipes share the time."/>
+        <text name="hm_function_webstube" text="Weave blankets, clothes and rope from wool, fabric and straw. Bring pallets or bales; running recipes share the time."/>
+        <text name="hm_line_srx_hm_braumalz" text="+ Brewing malt"/>
+        <text name="hm_line_srx_hm_butterkuchen" text="+ Farm butter cake"/>
+        <text name="hm_line_srx_hm_handmuehle" text="+ Hand mill flour"/>
+        <text name="hm_line_srx_hm_hirsemalz" text="+ Sorghum malt"/>
+        <text name="hm_line_srx_hm_hofbier" text="+ Farm beer"/>
+        <text name="hm_line_srx_hm_hofbrotzeit" text="+ Farm snack board"/>
+        <text name="hm_line_srx_hm_hofkorn" text="+ Grain spirit"/>
+        <text name="hm_line_srx_hm_hofseil" text="+ Farm rope from wool and straw"/>
+        <text name="hm_line_srx_hm_honigbier" text="+ Honey beer"/>
+        <text name="hm_line_srx_hm_honigkuchen" text="+ Honey cake"/>
+        <text name="hm_line_srx_hm_kartoffelbrand" text="+ Potato spirit"/>
+        <text name="hm_line_srx_hm_kellerkaese_jung" text="+ Cellar cheese, young"/>
+        <text name="hm_line_srx_hm_kellerkaese_lang" text="+ Cellar cheese, long aged"/>
+        <text name="hm_line_srx_hm_kesselchips" text="+ Kettle crisps with salt"/>
+        <text name="hm_line_srx_hm_kiste_winter" text="+ Winter vegetable box"/>
+        <text name="hm_line_srx_hm_koernerfutter" text="+ Grain pig feed"/>
+        <text name="hm_line_srx_hm_korb_feines" text="+ Fine basket"/>
+        <text name="hm_line_srx_hm_korb_fruehstueck" text="+ Breakfast basket"/>
+        <text name="hm_line_srx_hm_korb_gruss" text="+ Welcome basket"/>
+        <text name="hm_line_srx_hm_korb_keller" text="+ Cellar basket"/>
+        <text name="hm_line_srx_hm_korb_kinder" text="+ Kids basket"/>
+        <text name="hm_line_srx_hm_korb_mozzarella" text="+ Mozzarella basket"/>
+        <text name="hm_line_srx_hm_korb_sonntag" text="+ Sunday basket"/>
+        <text name="hm_line_srx_hm_korb_teich" text="+ Pond basket"/>
+        <text name="hm_line_srx_hm_mischgewebe" text="+ Blended fabric"/>
+        <text name="hm_line_srx_hm_molkefutter" text="+ Pig feed with whey"/>
+        <text name="hm_line_srx_hm_nudelsuppe" text="+ Farm noodle soup"/>
+        <text name="hm_line_srx_hm_pilzsuppe" text="+ Farm mushroom soup"/>
+        <text name="hm_line_srx_hm_rohrbrand" text="+ Cane spirit"/>
+        <text name="hm_line_srx_hm_ruebenbrand" text="+ Beet spirit"/>
+        <text name="hm_line_srx_hm_saatmischung" text="+ Seed mix"/>
+        <text name="hm_line_srx_hm_schaukelschaf" text="+ Rocking sheep"/>
+        <text name="hm_line_srx_hm_strickwaren" text="+ Knitwear"/>
+        <text name="hm_line_srx_hm_teichfutter" text="+ Farm pond feed"/>
+        <text name="hm_line_srx_hm_wein_auslese" text="+ Farm wine, select"/>
+        <text name="hm_line_srx_hm_wein_jung" text="+ Young farm wine"/>
+        <text name="hm_line_srx_hm_weinbrand" text="+ Brandy"/>
+        <text name="hm_line_srx_hm_wolldecke" text="+ Wool blanket"/>
+        <text name="hm_line_srx_hm_wollpellets" text="+ Wool pellets (fertilizer)"/>
+    </texts>
+</l10n>

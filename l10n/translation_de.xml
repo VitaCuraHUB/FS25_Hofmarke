@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <texts>
+        <text name="hm_building_futterkueche" text="Futterküche"/>
+        <text name="hm_building_gartenkueche" text="Gartenküche"/>
+        <text name="hm_building_hofbrauerei" text="Hofbrauerei und Brennerei"/>
+        <text name="hm_building_hofkueche" text="Hofküche"/>
+        <text name="hm_building_hofladen" text="Hofladen"/>
+        <text name="hm_building_packstube" text="Packstube"/>
+        <text name="hm_building_reifekeller" text="Reifekeller"/>
+        <text name="hm_building_webstube" text="Webstube"/>
+        <text name="hm_fillType_cellarcheese" text="Kellerkäse"/>
+        <text name="hm_fillType_crate" text="Spankiste"/>
+        <text name="hm_fillType_farmbasket" text="Hofkorb"/>
+        <text name="hm_fillType_farmbeer" text="Hofbier"/>
+        <text name="hm_fillType_farmsnack" text="Hofbrotzeit"/>
+        <text name="hm_fillType_freshwhey" text="Frische Molke"/>
+        <text name="hm_fillType_honeycake" text="Honigkuchen"/>
+        <text name="hm_fillType_malt" text="Braumalz"/>
+        <text name="hm_fillType_pellets" text="Pellets"/>
+        <text name="hm_fillType_smokedfish" text="Räucherfisch"/>
+        <text name="hm_fillType_spirit" text="Hofbrand"/>
+        <text name="hm_fillType_wine" text="Hofwein"/>
+        <text name="hm_fillType_woodtoy" text="Holzspielzeug"/>
+        <text name="hm_fillType_woolblanket" text="Wolldecke"/>
+        <text name="hm_function_futterkueche" text="Mischt Futter und Saatgut aus eurem Getreide. Kippt Körner ab; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_gartenkueche" text="Kocht Suppen, Salate und Fertiges aus eurem Gemüse. Kippt Wurzelgemüse ab; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_hofbrauerei" text="Braut Bier und brennt Feines aus Korn, Kartoffeln und Obst. Kippt ab, holt volle Fässer; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_hofkueche" text="Backt Kuchen, belegt Brote und macht Knabberzeug aus eurer Ernte. Bringt Mehl, Eier und Gemüse; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_hofladen" text="Verkauft eure Hofprodukte direkt am Hof. Paletten abstellen, und für Spezialitäten gibt es etwas mehr."/>
+        <text name="hm_function_packstube" text="Packt eure Hofprodukte in schöne Körbe und Kisten. Stellt die Paletten hin; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_reifekeller" text="Lasst Käse und Wein in Ruhe reifen, bis sie richtig gut sind. Stellt die Ware hinein; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_webstube" text="Webt aus Wolle, Stoff und Stroh Decken, Kleidung und Seile. Bringt Paletten oder Ballen; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_line_srx_hm_braumalz" text="+ Braumalz"/>
+        <text name="hm_line_srx_hm_butterkuchen" text="+ Butterkuchen vom Blech"/>
+        <text name="hm_line_srx_hm_handmuehle" text="+ Mehl von der Handmühle"/>
+        <text name="hm_line_srx_hm_hirsemalz" text="+ Hirsemalz (Braumalz)"/>
+        <text name="hm_line_srx_hm_hofbier" text="+ Hofbier"/>
+        <text name="hm_line_srx_hm_hofbrotzeit" text="+ Hofbrotzeit"/>
+        <text name="hm_line_srx_hm_hofkorn" text="+ Hofkorn (Hofbrand)"/>
+        <text name="hm_line_srx_hm_hofseil" text="+ Hofseil aus Wolle und Stroh"/>
+        <text name="hm_line_srx_hm_honigbier" text="+ Honigbier (Hofbier)"/>
+        <text name="hm_line_srx_hm_honigkuchen" text="+ Honigkuchen"/>
+        <text name="hm_line_srx_hm_kartoffelbrand" text="+ Kartoffelbrand (Hofbrand)"/>
+        <text name="hm_line_srx_hm_kellerkaese_jung" text="+ Kellerkäse, jung"/>
+        <text name="hm_line_srx_hm_kellerkaese_lang" text="+ Kellerkäse, lang gereift"/>
+        <text name="hm_line_srx_hm_kesselchips" text="+ Kesselchips mit Salz"/>
+        <text name="hm_line_srx_hm_kiste_winter" text="+ Gemüsekiste Winter (Hofkorb)"/>
+        <text name="hm_line_srx_hm_koernerfutter" text="+ Körner-Kraftfutter"/>
+        <text name="hm_line_srx_hm_korb_feines" text="+ Hofkorb Feines"/>
+        <text name="hm_line_srx_hm_korb_fruehstueck" text="+ Frühstückskorb (Hofkorb)"/>
+        <text name="hm_line_srx_hm_korb_gruss" text="+ Begrüßungskorb (Hofkorb)"/>
+        <text name="hm_line_srx_hm_korb_keller" text="+ Kellerkorb (Hofkorb)"/>
+        <text name="hm_line_srx_hm_korb_kinder" text="+ Korb für die Kleinen (Hofkorb)"/>
+        <text name="hm_line_srx_hm_korb_mozzarella" text="+ Hofkorb Mozzarella"/>
+        <text name="hm_line_srx_hm_korb_sonntag" text="+ Hofkorb Sonntag"/>
+        <text name="hm_line_srx_hm_korb_teich" text="+ Hofkorb vom Teich"/>
+        <text name="hm_line_srx_hm_mischgewebe" text="+ Mischgewebe (Stoff)"/>
+        <text name="hm_line_srx_hm_molkefutter" text="+ Schweinefutter mit Molke"/>
+        <text name="hm_line_srx_hm_nudelsuppe" text="+ Nudelsuppe vom Hof"/>
+        <text name="hm_line_srx_hm_pilzsuppe" text="+ Pilzsuppe vom Hof"/>
+        <text name="hm_line_srx_hm_rohrbrand" text="+ Rohrbrand (Hofbrand)"/>
+        <text name="hm_line_srx_hm_ruebenbrand" text="+ Rübenbrand (Hofbrand)"/>
+        <text name="hm_line_srx_hm_saatmischung" text="+ Saatgutmischung"/>
+        <text name="hm_line_srx_hm_schaukelschaf" text="+ Schaukelschaf"/>
+        <text name="hm_line_srx_hm_strickwaren" text="+ Strickwaren (Kleidung)"/>
+        <text name="hm_line_srx_hm_teichfutter" text="+ Teichfutter vom Hof"/>
+        <text name="hm_line_srx_hm_wein_auslese" text="+ Hofwein, Auslese"/>
+        <text name="hm_line_srx_hm_wein_jung" text="+ Hofwein, jung"/>
+        <text name="hm_line_srx_hm_weinbrand" text="+ Weinbrand (Hofbrand)"/>
+        <text name="hm_line_srx_hm_wolldecke" text="+ Wolldecke"/>
+        <text name="hm_line_srx_hm_wollpellets" text="+ Wollpellets (Dünger)"/>
+    </texts>
+</l10n>

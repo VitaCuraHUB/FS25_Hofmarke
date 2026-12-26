@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/brandless/productionPointsSmall/cannedPackagedFactory/cannedPackagedFactory.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_gartenkueche"/>
+            <set path="placeable.storeData.price" value="42000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_gartenkueche"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(12)"/>
+            <remove path="placeable.productionPoint.productions.production(11)"/>
+            <remove path="placeable.productionPoint.productions.production(10)"/>
+            <remove path="placeable.productionPoint.productions.production(9)"/>
+            <remove path="placeable.productionPoint.productions.production(8)"/>
+            <remove path="placeable.productionPoint.productions.production(7)"/>
+            <remove path="placeable.productionPoint.productions.production(6)"/>
+            <remove path="placeable.productionPoint.productions.production(5)"/>
+            <remove path="placeable.productionPoint.productions.production(4)"/>
+            <remove path="placeable.productionPoint.productions.production(3)"/>
+            <remove path="placeable.productionPoint.productions.production(2)"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(25)"/>
+            <remove path="placeable.productionPoint.storage.capacity(24)"/>
+            <remove path="placeable.productionPoint.storage.capacity(23)"/>
+            <remove path="placeable.productionPoint.storage.capacity(22)"/>
+            <remove path="placeable.productionPoint.storage.capacity(21)"/>
+            <remove path="placeable.productionPoint.storage.capacity(20)"/>
+            <remove path="placeable.productionPoint.storage.capacity(19)"/>
+            <remove path="placeable.productionPoint.storage.capacity(18)"/>
+            <remove path="placeable.productionPoint.storage.capacity(17)"/>
+            <remove path="placeable.productionPoint.storage.capacity(16)"/>
+            <remove path="placeable.productionPoint.storage.capacity(15)"/>
+            <remove path="placeable.productionPoint.storage.capacity(14)"/>
+            <remove path="placeable.productionPoint.storage.capacity(13)"/>
+            <remove path="placeable.productionPoint.storage.capacity(12)"/>
+            <remove path="placeable.productionPoint.storage.capacity(11)"/>
+            <remove path="placeable.productionPoint.storage.capacity(10)"/>
+            <remove path="placeable.productionPoint.storage.capacity(9)"/>
+            <remove path="placeable.productionPoint.storage.capacity(8)"/>
+            <remove path="placeable.productionPoint.storage.capacity(7)"/>
+            <remove path="placeable.productionPoint.storage.capacity(6)"/>
+            <remove path="placeable.productionPoint.storage.capacity(5)"/>
+            <remove path="placeable.productionPoint.storage.capacity(4)"/>
+            <remove path="placeable.productionPoint.storage.capacity(3)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="CARROT"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="10500"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="PARSNIP"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="10500"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="BEETROOT"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="35000"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="POTATO"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="14500"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="HM_FARMBASKET"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="OYSTER"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="7000"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="BUTTER"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#fillType" value="SPRING_ONION"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#fillType" value="SOUPCANSMIXED"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="16000"/>
+            <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="CARROT PARSNIP BEETROOT POTATO"/>
+            <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="OYSTER BUTTER SPRING_ONION"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_kiste_winter"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_kiste_winter"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="2.37"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="17.9"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="CARROT"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#fillType" value="PARSNIP"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(2)#fillType" value="BEETROOT"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(2)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(3)#fillType" value="POTATO"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(3)#amount" value="80"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="10.5"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_pilzsuppe"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_pilzsuppe"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="1.56"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="16.4"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="OYSTER"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#fillType" value="BUTTER"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#amount" value="10"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(2)#fillType" value="SPRING_ONION"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(2)#amount" value="10"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(3)#fillType" value="CARROT"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(3)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="SOUPCANSMIXED"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="139.7"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_gartenkueche</name>
+        <functions>
+            <function>$l10n_hm_function_gartenkueche</function>
+        </functions>
+        <image>$data/placeables/brandless/productionPointsSmall/cannedPackagedFactory/store_cannedPackagedFactory.png</image>
+        <price>42000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

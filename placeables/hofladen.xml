@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="sellingStation">
+    <parentFile xmlFilename="$data/placeables/brandless/farmerKioskBig/farmerKioskBig.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_hofladen"/>
+            <set path="placeable.storeData.price" value="60000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_hofladen"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <set path="placeable.sellingStation.fillType(0)#name" value="HM_FARMBASKET"/>
+            <set path="placeable.sellingStation.fillType(0)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(0)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(1)#name" value="HM_HONEYCAKE"/>
+            <set path="placeable.sellingStation.fillType(1)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(1)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(2)#name" value="HM_WOOLBLANKET"/>
+            <set path="placeable.sellingStation.fillType(2)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(2)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(3)#name" value="HM_CELLARCHEESE"/>
+            <set path="placeable.sellingStation.fillType(3)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(3)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(4)#name" value="HM_FARMSNACK"/>
+            <set path="placeable.sellingStation.fillType(4)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(4)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(5)#name" value="HM_FRESHWHEY"/>
+            <set path="placeable.sellingStation.fillType(5)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(5)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(6)#name" value="HM_MALT"/>
+            <set path="placeable.sellingStation.fillType(6)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(6)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(7)#name" value="HM_FARMBEER"/>
+            <set path="placeable.sellingStation.fillType(7)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(7)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(8)#name" value="HM_SPIRIT"/>
+            <set path="placeable.sellingStation.fillType(8)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(8)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(9)#name" value="HM_WINE"/>
+            <set path="placeable.sellingStation.fillType(9)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(9)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(10)#name" value="HM_SMOKEDFISH"/>
+            <set path="placeable.sellingStation.fillType(10)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(10)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(11)#name" value="HM_CRATE"/>
+            <set path="placeable.sellingStation.fillType(11)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(11)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(12)#name" value="HM_WOODTOY"/>
+            <set path="placeable.sellingStation.fillType(12)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(12)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(13)#name" value="HM_PELLETS"/>
+            <set path="placeable.sellingStation.fillType(13)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(13)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(14)#name" value="AGEGOATCHEESE"/>
+            <set path="placeable.sellingStation.fillType(14)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(14)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.fillType(15)#name" value="GORGONZOLA"/>
+            <set path="placeable.sellingStation.fillType(15)#priceScale" value="1.125"/>
+            <set path="placeable.sellingStation.fillType(15)#supportsGreatDemand" value="false"/>
+            <set path="placeable.sellingStation.unloadTrigger#fillTypeCategories" value="SELLINGSTATION_PRODUCTSFOOD SELLINGSTATION_PRODUCTS"/>
+            <set path="placeable.sellingStation.unloadTrigger#fillTypes" value="FISH FIREWOOD CANOLAMEAL CORNGLUTENMEAL CHARCOAL HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS"/>
+            <set path="placeable.sellingStation.palletTrigger#fillTypeCategories" value="SELLINGSTATION_PRODUCTSFOOD SELLINGSTATION_PRODUCTS"/>
+            <set path="placeable.sellingStation.palletTrigger#fillTypes" value="FISH FIREWOOD CANOLAMEAL CORNGLUTENMEAL CHARCOAL HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_hofladen</name>
+        <functions>
+            <function>$l10n_hm_function_hofladen</function>
+        </functions>
+        <image>$data/placeables/brandless/farmerKioskBig/store_farmerKioskBig.png</image>
+        <price>60000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>sellingPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>sellingPoints</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>
