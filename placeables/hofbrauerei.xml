@@ -46,15 +46,15 @@
             <remove path="placeable.productionPoint.storage.capacity(1)"/>
             <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
             <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="BARLEY"/>
-            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="44500"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="38500"/>
             <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="WOODCHIPS"/>
             <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="10000"/>
             <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="HM_MALT"/>
-            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="33500"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="34500"/>
             <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="SORGHUM"/>
             <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="32500"/>
             <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="WATER"/>
-            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="28000"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="24000"/>
             <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="HM_FARMBEER"/>
             <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="22500"/>
             <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="HONEY"/>
@@ -62,7 +62,7 @@
             <set path="placeable.productionPoint.storage.capacity(7)#fillType" value="WHEAT"/>
             <set path="placeable.productionPoint.storage.capacity(7)#capacity" value="21000"/>
             <set path="placeable.productionPoint.storage.capacity(8)#fillType" value="HM_SPIRIT"/>
-            <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="10500"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="12000"/>
             <set path="placeable.productionPoint.storage.capacity(9)#fillType" value="POTATO"/>
             <set path="placeable.productionPoint.storage.capacity(9)#capacity" value="33500"/>
             <set path="placeable.productionPoint.storage.capacity(10)#fillType" value="SUGARBEET"/>
@@ -72,47 +72,47 @@
             <set path="placeable.productionPoint.storage.capacity(12)#fillType" value="BARREL"/>
             <set path="placeable.productionPoint.storage.capacity(12)#capacity" value="2000"/>
             <set path="placeable.productionPoint.storage.capacity(13)#fillType" value="GRAPE"/>
-            <set path="placeable.productionPoint.storage.capacity(13)#capacity" value="23500"/>
+            <set path="placeable.productionPoint.storage.capacity(13)#capacity" value="19500"/>
             <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="BARLEY WOODCHIPS SORGHUM WATER WHEAT POTATO SUGARBEET SUGARCANE GRAPE"/>
             <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="HM_MALT HONEY BARREL"/>
             <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_braumalz"/>
             <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_braumalz"/>
-            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="3.06"/>
-            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="36.9"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="2.67"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="32.1"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="BARLEY"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#fillType" value="WOODCHIPS"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#amount" value="20"/>
             <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="HM_MALT"/>
-            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="150.6"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="166.8"/>
             <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_hirsemalz"/>
             <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_hirsemalz"/>
-            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="2.25"/>
-            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="36.8"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="2.23"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="36.4"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="SORGHUM"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#fillType" value="WOODCHIPS"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#amount" value="20"/>
             <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="HM_MALT"/>
-            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="204.6"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="214"/>
             <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_hofbier"/>
             <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_hofbier"/>
-            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="1.88"/>
-            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="32.5"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="1.52"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="26.2"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="HM_MALT"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#fillType" value="WATER"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="HM_FARMBEER"/>
-            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="166.2"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="203.8"/>
             <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_honigbier"/>
             <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_honigbier"/>
-            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="1.94"/>
-            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="30.7"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="1.66"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="26.3"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="HM_MALT"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="80"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#fillType" value="HONEY"/>
@@ -120,7 +120,7 @@
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#fillType" value="WATER"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="HM_FARMBEER"/>
-            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="152"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="180.4"/>
             <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_hofkorn"/>
             <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_hofkorn"/>
@@ -133,7 +133,7 @@
             <set path="placeable.productionPoint.productions.production(4).inputs.input(2)#fillType" value="WATER"/>
             <set path="placeable.productionPoint.productions.production(4).inputs.input(2)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="HM_SPIRIT"/>
-            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="65.2"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="67.4"/>
             <set path="placeable.productionPoint.productions.production(5)#id" value="srx_hm_kartoffelbrand"/>
             <set path="placeable.productionPoint.productions.production(5)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(5)#params" value="$l10n_hm_line_srx_hm_kartoffelbrand"/>
@@ -146,7 +146,7 @@
             <set path="placeable.productionPoint.productions.production(5).inputs.input(2)#fillType" value="WATER"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(2)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#fillType" value="HM_SPIRIT"/>
-            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="81.6"/>
+            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="85.4"/>
             <set path="placeable.productionPoint.productions.production(6)#id" value="srx_hm_ruebenbrand"/>
             <set path="placeable.productionPoint.productions.production(6)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(6)#params" value="$l10n_hm_line_srx_hm_ruebenbrand"/>
@@ -174,14 +174,14 @@
             <set path="placeable.productionPoint.productions.production(8)#id" value="srx_hm_weinbrand"/>
             <set path="placeable.productionPoint.productions.production(8)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(8)#params" value="$l10n_hm_line_srx_hm_weinbrand"/>
-            <set path="placeable.productionPoint.productions.production(8)#cyclesPerHour" value="1.63"/>
-            <set path="placeable.productionPoint.productions.production(8)#costsPerActiveHour" value="33.4"/>
+            <set path="placeable.productionPoint.productions.production(8)#cyclesPerHour" value="1.33"/>
+            <set path="placeable.productionPoint.productions.production(8)#costsPerActiveHour" value="27.2"/>
             <set path="placeable.productionPoint.productions.production(8).inputs.input(0)#fillType" value="GRAPE"/>
             <set path="placeable.productionPoint.productions.production(8).inputs.input(0)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(8).inputs.input(1)#fillType" value="BARREL"/>
             <set path="placeable.productionPoint.productions.production(8).inputs.input(1)#amount" value="3"/>
             <set path="placeable.productionPoint.productions.production(8).outputs.output(0)#fillType" value="HM_SPIRIT"/>
-            <set path="placeable.productionPoint.productions.production(8).outputs.output(0)#amount" value="80.1"/>
+            <set path="placeable.productionPoint.productions.production(8).outputs.output(0)#amount" value="101"/>
         </attributes>
     </parentFile>
     <storeData>

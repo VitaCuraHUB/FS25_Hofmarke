@@ -77,8 +77,8 @@
             <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_korb_feines"/>
             <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_korb_feines"/>
-            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="0.68"/>
-            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="16.3"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="0.59"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="14.2"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="HM_CELLARCHEESE"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="20"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#fillType" value="HM_FARMBEER"/>
@@ -88,12 +88,12 @@
             <set path="placeable.productionPoint.productions.production(2).inputs.input(3)#fillType" value="HM_CRATE"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(3)#amount" value="2"/>
             <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="33.3"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="36.2"/>
             <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_korb_sonntag"/>
             <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_korb_sonntag"/>
-            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="0.59"/>
-            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="13.8"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="0.39"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="9.1"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="CEREAL"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="25"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#fillType" value="HM_HONEYCAKE"/>
@@ -101,12 +101,12 @@
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#fillType" value="MILK_BOTTLED"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#amount" value="30"/>
             <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="32.5"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="44.3"/>
             <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_korb_mozzarella"/>
             <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_korb_mozzarella"/>
-            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="0.74"/>
-            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="16.1"/>
+            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="0.56"/>
+            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="12.2"/>
             <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#fillType" value="BUFFALOMOZZARELLA"/>
             <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#amount" value="10"/>
             <set path="placeable.productionPoint.productions.production(4).inputs.input(1)#fillType" value="HM_FARMBEER"/>
@@ -116,12 +116,12 @@
             <set path="placeable.productionPoint.productions.production(4).inputs.input(3)#fillType" value="HM_CRATE"/>
             <set path="placeable.productionPoint.productions.production(4).inputs.input(3)#amount" value="2"/>
             <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="30.3"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="35.3"/>
             <set path="placeable.productionPoint.productions.production(5)#id" value="srx_hm_korb_teich"/>
             <set path="placeable.productionPoint.productions.production(5)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(5)#params" value="$l10n_hm_line_srx_hm_korb_teich"/>
-            <set path="placeable.productionPoint.productions.production(5)#cyclesPerHour" value="0.8"/>
-            <set path="placeable.productionPoint.productions.production(5)#costsPerActiveHour" value="13.9"/>
+            <set path="placeable.productionPoint.productions.production(5)#cyclesPerHour" value="0.73"/>
+            <set path="placeable.productionPoint.productions.production(5)#costsPerActiveHour" value="12.6"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(0)#fillType" value="HM_SMOKEDFISH"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(0)#amount" value="25"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(1)#fillType" value="BREAD"/>
@@ -129,12 +129,12 @@
             <set path="placeable.productionPoint.productions.production(5).inputs.input(2)#fillType" value="BUTTER"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(2)#amount" value="10"/>
             <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="24.1"/>
+            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="27.8"/>
             <set path="placeable.productionPoint.productions.production(6)#id" value="srx_hm_korb_keller"/>
             <set path="placeable.productionPoint.productions.production(6)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(6)#params" value="$l10n_hm_line_srx_hm_korb_keller"/>
-            <set path="placeable.productionPoint.productions.production(6)#cyclesPerHour" value="0.8"/>
-            <set path="placeable.productionPoint.productions.production(6)#costsPerActiveHour" value="16.2"/>
+            <set path="placeable.productionPoint.productions.production(6)#cyclesPerHour" value="0.44"/>
+            <set path="placeable.productionPoint.productions.production(6)#costsPerActiveHour" value="9"/>
             <set path="placeable.productionPoint.productions.production(6).inputs.input(0)#fillType" value="HM_WINE"/>
             <set path="placeable.productionPoint.productions.production(6).inputs.input(0)#amount" value="30"/>
             <set path="placeable.productionPoint.productions.production(6).inputs.input(1)#fillType" value="CHEESE"/>
@@ -144,7 +144,7 @@
             <set path="placeable.productionPoint.productions.production(6).inputs.input(3)#fillType" value="HM_CRATE"/>
             <set path="placeable.productionPoint.productions.production(6).inputs.input(3)#amount" value="2"/>
             <set path="placeable.productionPoint.productions.production(6).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(6).outputs.output(0)#amount" value="28.1"/>
+            <set path="placeable.productionPoint.productions.production(6).outputs.output(0)#amount" value="41.1"/>
             <set path="placeable.productionPoint.productions.production(7)#id" value="srx_hm_korb_kinder"/>
             <set path="placeable.productionPoint.productions.production(7)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(7)#params" value="$l10n_hm_line_srx_hm_korb_kinder"/>
@@ -157,7 +157,7 @@
             <set path="placeable.productionPoint.productions.production(7).inputs.input(2)#fillType" value="HM_CRATE"/>
             <set path="placeable.productionPoint.productions.production(7).inputs.input(2)#amount" value="2"/>
             <set path="placeable.productionPoint.productions.production(7).outputs.output(0)#fillType" value="HM_FARMBASKET"/>
-            <set path="placeable.productionPoint.productions.production(7).outputs.output(0)#amount" value="18.9"/>
+            <set path="placeable.productionPoint.productions.production(7).outputs.output(0)#amount" value="19.5"/>
         </attributes>
     </parentFile>
     <storeData>

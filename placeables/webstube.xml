@@ -12,15 +12,15 @@
             <remove path="placeable.productionPoint.storage.capacity(1)"/>
             <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
             <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="FABRIC"/>
-            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="4000"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="4500"/>
             <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="WOOL"/>
             <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="11000"/>
             <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="HM_WOOLBLANKET"/>
-            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="2000"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="2500"/>
             <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="CLOTHES"/>
             <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="2000"/>
             <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="FERTILIZER"/>
-            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="10000"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="15000"/>
             <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="COTTON"/>
             <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="4000"/>
             <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="STRAW"/>
@@ -30,7 +30,7 @@
             <set path="placeable.productionPoint.storage.capacity(8)#fillType" value="BOARDS"/>
             <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="4500"/>
             <set path="placeable.productionPoint.storage.capacity(9)#fillType" value="HM_WOODTOY"/>
-            <set path="placeable.productionPoint.storage.capacity(9)#capacity" value="4000"/>
+            <set path="placeable.productionPoint.storage.capacity(9)#capacity" value="4500"/>
             <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="FABRIC WOOL COTTON BOARDS"/>
             <set path="placeable.productionPoint.sellingStation.baleTrigger#fillTypes" value="STRAW COTTON WOOL"/>
             <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_wolldecke"/>
@@ -43,7 +43,7 @@
             <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#fillType" value="WOOL"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(1)#amount" value="30"/>
             <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="HM_WOOLBLANKET"/>
-            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="42"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="51.6"/>
             <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_strickwaren"/>
             <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_strickwaren"/>
@@ -54,7 +54,7 @@
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#fillType" value="WOOL"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#amount" value="20"/>
             <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="CLOTHES"/>
-            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="50.2"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="59.8"/>
             <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_wollpellets"/>
             <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_wollpellets"/>
@@ -63,7 +63,7 @@
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="WOOL"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="FERTILIZER"/>
-            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="88.1"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="133.7"/>
             <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_mischgewebe"/>
             <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_mischgewebe"/>
@@ -74,7 +74,7 @@
             <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#fillType" value="COTTON"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="FABRIC"/>
-            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="105.8"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="123"/>
             <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_hofseil"/>
             <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_hofseil"/>
@@ -96,7 +96,7 @@
             <set path="placeable.productionPoint.productions.production(5).inputs.input(1)#fillType" value="WOOL"/>
             <set path="placeable.productionPoint.productions.production(5).inputs.input(1)#amount" value="30"/>
             <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#fillType" value="HM_WOODTOY"/>
-            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="33.1"/>
+            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="41.8"/>
         </attributes>
     </parentFile>
     <storeData>

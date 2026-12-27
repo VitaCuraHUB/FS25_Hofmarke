@@ -1,6 +1,6 @@
 {
  "mod": {
-  "version": "1.0.1.0",
+  "version": "1.1.0.0",
   "de": "Hofmarke",
   "en": "Farm brand",
   "de_text": "Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.",
@@ -542,7 +542,7 @@
    "de": "Braumalz",
    "en": "Brewing malt",
    "masse": 0.4,
-   "preis": 1.0,
+   "preis": 1.12,
    "palette": "$data/objects/pallets/flourPallet/flourBoxPallet.xml",
    "hud": "$dataS/menu/hud/fillTypes/hud_fill_flour.png",
    "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",
@@ -614,7 +614,7 @@
    "de": "Hofwein",
    "en": "Farm wine",
    "masse": 1.0,
-   "preis": 2.8,
+   "preis": 3.5,
    "palette": "$data/objects/pallets/grapeJuicePallet/grapeJuicePallet.xml",
    "hud": "$dataS/menu/hud/fillTypes/hud_fill_grapeJuice.png",
    "kategorie": "SELLINGSTATION_PRODUCTSFOOD PRODUCT",

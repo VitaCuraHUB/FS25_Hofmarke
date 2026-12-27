@@ -176,7 +176,7 @@ pruefe(set(HM) <= braucht, 'Sorten ohne Rezept:', set(HM) - braucht)
 
 # 5. modDesc
 md = lies('modDesc.xml')
-pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.0.1.0', 'Version')
+pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.1.0.0', 'Version')
 pruefe([d.text for d in md.findall('dependencies/dependency')] == ['FS25_ServerRules'], 'Abhaengigkeit')
 items = [i.get('xmlFilename') for i in md.iter('storeItem')]
 pruefe(items == ['placeables/%s.xml' % g['id'] for g in CFG['gebaeude']] + ['pallets/%s.xml' % n[3:].lower() for n in HM], 'storeItems')

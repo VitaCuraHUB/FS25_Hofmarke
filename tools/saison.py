@@ -27,5 +27,5 @@ for s in cfg['sorten']:
     assert sum(v) == ziel and len(v) == 12
     s['monate'] = [x / 100 for x in v]
     print(s['de'].ljust(15), ' '.join('%.2f' % x for x in s['monate']), '| Mittel %.3f' % (sum(s['monate']) / 12))
-cfg['mod']['version'] = '1.0.1.0'
+cfg['mod']['version'] = '1.1.0.0'
 json.dump(cfg, open(P, 'w', encoding='utf8', newline='\n'), ensure_ascii=False, indent=1); open(P, 'a', encoding='utf8', newline='\n').write('\n')

@@ -31,15 +31,15 @@
             <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="CHEESE"/>
             <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="5500"/>
             <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="HM_CELLARCHEESE"/>
-            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="4500"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="5500"/>
             <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="ROADSALT"/>
             <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="10000"/>
             <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="GRAPEJUICE"/>
-            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="5500"/>
             <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="BARREL"/>
             <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="2000"/>
             <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="HM_WINE"/>
-            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="7500"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="5500"/>
             <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="RAISINS"/>
             <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="2000"/>
             <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="ROADSALT"/>
@@ -52,7 +52,7 @@
             <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="CHEESE"/>
             <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="100"/>
             <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="HM_CELLARCHEESE"/>
-            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="81.4"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="100.6"/>
             <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_kellerkaese_lang"/>
             <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_kellerkaese_lang"/>
@@ -63,12 +63,12 @@
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#fillType" value="ROADSALT"/>
             <set path="placeable.productionPoint.productions.production(1).inputs.input(1)#amount" value="3"/>
             <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="HM_CELLARCHEESE"/>
-            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="96.1"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="110.7"/>
             <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_wein_jung"/>
             <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_wein_jung"/>
-            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="0.41"/>
-            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="18.8"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="0.37"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="16.8"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="GRAPEJUICE"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(2).inputs.input(1)#fillType" value="BARREL"/>
@@ -78,8 +78,8 @@
             <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_wein_auslese"/>
             <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
             <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_wein_auslese"/>
-            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="0.4"/>
-            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="22.8"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="0.22"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="12.8"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="GRAPEJUICE"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="200"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(1)#fillType" value="BARREL"/>
@@ -87,7 +87,7 @@
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#fillType" value="RAISINS"/>
             <set path="placeable.productionPoint.productions.production(3).inputs.input(2)#amount" value="50"/>
             <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="HM_WINE"/>
-            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="254.3"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="292.9"/>
         </attributes>
     </parentFile>
     <storeData>
