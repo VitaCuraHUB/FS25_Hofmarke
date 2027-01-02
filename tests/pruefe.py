@@ -8,7 +8,8 @@ arg = argparse.ArgumentParser()
 arg.add_argument('--rezepte', default=os.path.join(W, 'config', 'rezepte.json'))
 ARG = arg.parse_args()
 CFG = json.load(open(os.path.join(W, 'config', 'hofmarke.json'), encoding='utf8'))
-ALLE = [r for r in json.load(open(ARG.rezepte, encoding='utf8')) if r.get('mod') == 'FS25_Hofmarke']
+ERSATZ = json.load(open(os.path.join(W, 'config', 'rezepte-ersatz.json'), encoding='utf8'))
+ALLE = [r for r in json.load(open(ARG.rezepte, encoding='utf8')) if r.get('mod') == 'FS25_Hofmarke' and r['id'] not in {e['id'] for e in ERSATZ}] + ERSATZ
 XML = [r for r in ALLE if r['weg'] == 'xml']
 FEHLER = []
 def pruefe(ok, *text):
@@ -71,7 +72,10 @@ texte = {sp: {t.get('name'): t.get('text') for t in lies('l10n/translation_%s.xm
 pruefe(set(texte['de']) == set(texte['en']), 'Sprachen haben verschiedene Schluessel:', set(texte['de']) ^ set(texte['en']))
 
 # 2. Gebaeude
-pruefe(len(CFG['gebaeude']) == 8, '8 Gebaeude erwartet')
+pruefe(len(CFG['gebaeude']) == 16, '16 Gebaeude erwartet')
+pruefe(not [v for k, v in texte['de'].items() if k.startswith('hm_building_') and re.search(r'produkte Produktion', v)], 'Produktname ohne Bindestrich (x-Produktion)')
+NEU = [g for g in CFG['gebaeude'] if g.get('ersatz')]
+pruefe(len(NEU) == 8 and len({g['basis'] for g in CFG['gebaeude']}) == 16, '8 Ersatzgebaeude, jedes Modell nur einmal')
 linien_gesamt = grund_gesamt = 0
 for g in CFG['gebaeude']:
     k = g['id']; rel = 'placeables/%s.xml' % k
@@ -80,6 +84,8 @@ for g in CFG['gebaeude']:
         for v in list(el.attrib.values()) + [el.text or '']:
             for key in re.findall(r'\$l10n_(\w+)', v):
                 pruefe(key in texte['de'] or not key.startswith('hm_'), rel, 'Text fehlt:', key)
+    for el in fertig.iter():
+        for n, v in el.attrib.items(): pruefe(not v.startswith('data/'), rel, 'Verweis ohne $ sucht im Mod-Ordner:', el.tag, n, v)
     pruefe(root.findtext('storeData/brand') == CFG['marke'], rel, 'Marke')
     pruefe(root.findtext('storeData/price') == str(g['preis']), rel, 'Preis')
     bild = root.findtext('storeData/image')
@@ -111,6 +117,7 @@ for g in CFG['gebaeude']:
                 pruefe(lager.get(f, 0) >= m * r['cycles'] * 72, r['id'], 'Lager zu klein:', f)
         for f, m, a in r['inputs']:
             if a == 'Palette': pruefe(nimmt('palletTrigger', f), r['id'], 'keine Palettenannahme', f)
+            elif a == 'Holz': pruefe(nimmt('woodTrigger', f), r['id'], 'keine Holzannahme', f)
             elif f == 'STRAW': pruefe(nimmt('baleTrigger', f) or nimmt('unloadTrigger', f), r['id'], 'keine Strohannahme')
             else: pruefe(nimmt('unloadTrigger', f), r['id'], 'keine Schuettgutannahme', f)
         for f, m, a in r['outputs']:
@@ -125,8 +132,64 @@ for g in CFG['gebaeude']:
         aus = {f for r in xml_linien for f, _, a in r['outputs'] if a != 'Palette'}
         pruefe(set((lt.get('fillTypes') or '').split()) == aus or k != 'futterkueche', k, 'Verladung nur mit gelagerten Sorten', lt.get('fillTypes'), aus)
     wt = pp.find('sellingStation/woodTrigger')
-    pruefe(wt is None or wt.get('fillTypes') == '', k, 'Holztrigger nimmt noch Holz')
-pruefe(linien_gesamt == 39 and grund_gesamt == 7, '39 Linien und 7 Grundlinien erwartet:', linien_gesamt, grund_gesamt)
+    pruefe(wt is None or wt.get('fillTypes') == ('WOOD' if any(a == 'Holz' for r in xml_linien for _, _, a in r['inputs']) else ''), k, 'Holztrigger falsch')
+pruefe(linien_gesamt == 39 + len(ERSATZ) and grund_gesamt == 15, '%d Linien und 15 Grundlinien erwartet:' % (39 + len(ERSATZ)), linien_gesamt, grund_gesamt)
+
+def palette_liter(sorte):
+    p = next(f for f in spiel('$data/maps/maps_fillTypes.xml').iter('fillType') if f.get('name') == sorte).find('pallet')
+    datei = None if p is None else p.get('filename')
+    while datei:
+        r = spiel(datei)
+        menge = [u.get('capacity') for u in r.iter('fillUnit') if u.get('capacity')]
+        if menge: return float(menge[0])
+        datei = r.find('parentFile').get('xmlFilename')
+    return 0    # keine Palette (Baumwolle kommt in Ballen)
+
+# 2b. Ersatzgebaeude: Erloes-Regel, Durchsatz, Ausgabe lagerbar, Kennungen, kein Kreislauf
+SPIEL = {f.get('name'): f for f in spiel('$data/maps/maps_fillTypes.xml').iter('fillType') if f.get('name')}
+PREIS = {n: float(f.find('economy').get('pricePerLiter')) for n, f in SPIEL.items() if f.find('economy') is not None}
+PREIS.update({s['name']: s['preis'] for s in CFG['sorten']})
+alle_ids = [r['id'] for r in json.load(open(ARG.rezepte, encoding='utf8')) if r['id'] not in {e['id'] for e in ERSATZ}] + [e['id'] for e in ERSATZ]
+pruefe(len(alle_ids) == len(set(alle_ids)), 'Rezept-Kennung doppelt:', sorted({i for i in alle_ids if alle_ids.count(i) > 1}))
+for g in NEU:
+    zeilen = [r for r in ERSATZ if r['file'] == 'fs25_hofmarke/placeables/%s.xml' % g['id']]
+    pruefe(1 <= len(zeilen) <= 12, g['id'], 'Anzahl Rezepte', len(zeilen))
+    for r in zeilen:
+        ein = sum(PREIS[f] * m for f, m, _ in r['inputs']); aus = sum(PREIS[f] * m for f, m, _ in r['outputs'])
+        pruefe(aus >= 1.25 * ein, r['id'], 'Erloes unter 1,25-fach:', round(aus / ein, 2))
+        # die Balance des Servers laesst die grossen Fabriken bis etwa 2000 l je Stunde laufen, billige Rohstoffe brauchen mehr
+        pruefe(sum(m for _, m, _ in r['inputs']) * r['cycles'] <= 3000, r['id'], 'mehr als 3000 l Rohstoff je Stunde')
+        gewinn = (aus - ein) * r['cycles'] - r['costs']
+        pruefe(0 < gewinn <= 1.35 * g['preis'] / (24 * 18), r['id'], 'Gewinn je Stunde ausserhalb der Spanne:', round(gewinn))
+        for f, _, a in r['outputs']:
+            pruefe(a == 'Palette' and SPIEL[f].find('pallet') is not None, r['id'], 'Ausgabe hat keine Palette:', f)
+    gewinne = sorted(sum(PREIS[f] * m * r['cycles'] for f, m, _ in r['outputs']) - sum(PREIS[f] * m * r['cycles'] for f, m, _ in r['inputs']) - r['costs'] for r in zeilen)
+    mitte = (gewinne[(len(gewinne) - 1) // 2] + gewinne[len(gewinne) // 2]) / 2
+    pruefe(14 <= g['preis'] / mitte / 24 <= 24, g['id'], 'typisches Rezept nicht in 14 bis 24 Monaten bezahlt:', round(g['preis'] / mitte / 24, 1))
+    # Lager: 4 Spieltage Zutaten, 3 Spieltage Ausgabe, mindestens eine uebliche Fuhre
+    voll = {c.get('fillType'): float(c.get('capacity')) for c in wende_an('placeables/%s.xml' % g['id'])[1].findall('productionPoint/storage/capacity')}
+    for r in zeilen:
+        for stunden, art_liste in ((96, r['inputs']), (72, r['outputs'])):
+            for f, m, a in art_liste:
+                if a == 'Palette':
+                    fuhre = 6 * palette_liter(f) or 20000
+                else:
+                    fuhre = 15000 if f.endswith('MILK') else 20000
+                pruefe(voll.get(f, 0) >= max(m * r['cycles'] * stunden, fuhre), r['id'], 'Lager unter Bedarf oder Fuhre:', f, voll.get(f))
+for e in ERSATZ:
+    pruefe(any(e['file'] == 'fs25_hofmarke/placeables/%s.xml' % g['id'] for g in NEU), e['id'], 'Rezept ohne Ersatzgebaeude')
+# Kreislauf: ueber alle Rezepte der Mod darf keine Ware auf irgendeinem Weg wieder zu sich selbst werden
+kanten = {}
+for r in ERSATZ + [r for r in json.load(open(ARG.rezepte, encoding='utf8'))]:
+    for f, _, _ in r['inputs']: kanten.setdefault(f, set()).update(o for o, _, _ in r['outputs'])
+def erreichbar(von):
+    offen, da = list(kanten.get(von, ())), set()
+    while offen:
+        x = offen.pop()
+        if x not in da: da.add(x); offen += kanten.get(x, ())
+    return da
+kreise = sorted(f for f in kanten if f in erreichbar(f))
+pruefe(not kreise, 'Rezepte laufen im Kreis:', kreise)
 
 # 3. Hofladen
 _, fertig = wende_an('placeables/hofladen.xml')
@@ -176,7 +239,7 @@ pruefe(set(HM) <= braucht, 'Sorten ohne Rezept:', set(HM) - braucht)
 
 # 5. modDesc
 md = lies('modDesc.xml')
-pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.1.0.0', 'Version')
+pruefe(md.get('descVersion') == '114' and md.findtext('version') == '1.2.0.0', 'Version')
 pruefe([d.text for d in md.findall('dependencies/dependency')] == ['FS25_ServerRules'], 'Abhaengigkeit')
 items = [i.get('xmlFilename') for i in md.iter('storeItem')]
 pruefe(items == ['placeables/%s.xml' % g['id'] for g in CFG['gebaeude']] + ['pallets/%s.xml' % n[3:].lower() for n in HM], 'storeItems')
@@ -188,11 +251,12 @@ pruefe(os.path.exists(os.path.join(W, md.findtext('iconFilename'))), 'Symbol feh
 # 6. Texte und Laengen (Bauplan 6.2)
 for sp, t in texte.items():
     for key, v in t.items():
-        if key.startswith('hm_building_'): pruefe(len(v) <= 28, sp, key, 'Name zu lang', len(v))
+        # die Ersatzgebaeude behalten die Namen, die die Spieler kennen (bis 33 Zeichen)
+        if key.startswith('hm_building_'): pruefe(len(v) <= (33 if key[12:] in {g['id'] for g in NEU} else 28), sp, key, 'Name zu lang', len(v))
         if key.startswith('hm_function_'): pruefe(len(v) <= 140, sp, key, 'Gebaeudetext zu lang', len(v))
         if key.startswith('hm_function_'): pruefe(len(re.findall(r'\.(?: |$)', v)) == 2, sp, key, 'genau zwei Saetze erwartet')
         if key.startswith('hm_line_'): pruefe(len(v) <= 36 and v.startswith('+ '), sp, key, 'Rezeptname', len(v), v)
-pruefe(sum(k.startswith('hm_line_') for k in texte['de']) == 39, '39 Linientexte erwartet')
+pruefe(sum(k.startswith('hm_line_') for k in texte['de']) == 39 + len(ERSATZ), '%d Linientexte erwartet' % (39 + len(ERSATZ)))
 
 # 7. zweimal bauen ergibt dieselben Dateien
 ERZEUGT = ['modDesc.xml', 'fillTypes.xml', 'l10n/translation_de.xml', 'l10n/translation_en.xml'] + ['placeables/%s.xml' % g['id'] for g in CFG['gebaeude']] + ['pallets/%s.xml' % n[3:].lower() for n in HM]

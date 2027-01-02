@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/brandless/productionPointsGeneric/oilMill/oilMill.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_oelmuehle"/>
+            <set path="placeable.storeData.price" value="59000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_oelmuehle"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(4)"/>
+            <remove path="placeable.productionPoint.productions.production(3)"/>
+            <remove path="placeable.productionPoint.productions.production(2)"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(8)"/>
+            <remove path="placeable.productionPoint.storage.capacity(7)"/>
+            <remove path="placeable.productionPoint.storage.capacity(6)"/>
+            <remove path="placeable.productionPoint.storage.capacity(5)"/>
+            <remove path="placeable.productionPoint.storage.capacity(4)"/>
+            <remove path="placeable.productionPoint.storage.capacity(3)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="SUNFLOWER"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="51000"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="SUNFLOWER_OIL"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="20500"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="CANOLA"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="52500"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="CANOLA_OIL"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="21000"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="OLIVE"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="40000"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="OLIVE_OIL"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="12500"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="RICELONGGRAIN"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="63000"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#fillType" value="RICE_OIL"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#capacity" value="23500"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#fillType" value="RICE"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="39000"/>
+            <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="SUNFLOWER CANOLA OLIVE RICELONGGRAIN RICE"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_e_oelmuehle_sonnenblumenoel"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_e_oelmuehle_sonnenblumenoel"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="2.65"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="6.1"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="SUNFLOWER"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="SUNFLOWER_OIL"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="105.9"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_e_oelmuehle_rapsoel"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_e_oelmuehle_rapsoel"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="2.71"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="6.3"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="CANOLA"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="CANOLA_OIL"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="106.6"/>
+            <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_e_oelmuehle_olivenoel"/>
+            <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_e_oelmuehle_olivenoel"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="2.08"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="7"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="OLIVE"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="OLIVE_OIL"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="81.6"/>
+            <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_e_oelmuehle_reisoel"/>
+            <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_e_oelmuehle_reisoel"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="3.27"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="6"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="RICELONGGRAIN"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="RICE_OIL"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="83.4"/>
+            <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_e_oelmuehle_reisoel_reis"/>
+            <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_e_oelmuehle_reisoel_reis"/>
+            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="4.02"/>
+            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="5.7"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#fillType" value="RICE"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="RICE_OIL"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="80.3"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_oelmuehle</name>
+        <functions>
+            <function>$l10n_hm_function_oelmuehle</function>
+        </functions>
+        <image>$data/placeables/brandless/productionPointsGeneric/oilMill/store_oilMill.png</image>
+        <price>59000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

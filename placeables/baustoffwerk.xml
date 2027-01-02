@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/brandless/productionPointsSmall/cementFactory/cementFactory.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_baustoffwerk"/>
+            <set path="placeable.storeData.price" value="72000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_baustoffwerk"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <set path="placeable.base.canBeDeleted" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(5)"/>
+            <remove path="placeable.productionPoint.productions.production(4)"/>
+            <remove path="placeable.productionPoint.productions.production(3)"/>
+            <remove path="placeable.productionPoint.productions.production(2)"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(4)"/>
+            <remove path="placeable.productionPoint.storage.capacity(3)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="STONE"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="122500"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="CEMENT"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="16000"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="CEMENTBRICKS"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="11000"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="ROOFPLATES"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="11500"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="PLANKS"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="22000"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="WOODBEAM"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="15000"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="BOARDS"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="19000"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#fillType" value="PREFABWALL"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#capacity" value="8500"/>
+            <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="STONE"/>
+            <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="PLANKS BOARDS CEMENT"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_e_baustoffwerk_zement"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_e_baustoffwerk_zement"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="2.1"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="7.1"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="STONE"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="600"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="CEMENT"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="102.9"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_e_baustoffwerk_ziegel"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_e_baustoffwerk_ziegel"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="2"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="7.5"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="STONE"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="600"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="CEMENTBRICKS"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="74.1"/>
+            <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_e_baustoffwerk_dachplatten"/>
+            <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_e_baustoffwerk_dachplatten"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="2.12"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="7.9"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="STONE"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="600"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="ROOFPLATES"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="74.1"/>
+            <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_e_baustoffwerk_balken"/>
+            <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_e_baustoffwerk_balken"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="3.77"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="6.6"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="PLANKS"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="WOODBEAM"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="54"/>
+            <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_e_baustoffwerk_fertigwand"/>
+            <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_e_baustoffwerk_fertigwand"/>
+            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="3.29"/>
+            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="9.3"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#fillType" value="BOARDS"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(1)#fillType" value="CEMENT"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(1)#amount" value="30"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="PREFABWALL"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="35.4"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_baustoffwerk</name>
+        <functions>
+            <function>$l10n_hm_function_baustoffwerk</function>
+        </functions>
+        <image>$data/placeables/brandless/productionPointsSmall/cementFactory/store_cementFactory.png</image>
+        <price>72000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

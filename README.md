@@ -19,6 +19,19 @@ Nothing is a must, nothing runs out: build what you feel like.
 14 new goods come on pallets: farm basket, honey cake, wool blanket, cellar cheese, farm snack board, fresh whey, brewing
 malt, farm beer, farm spirit, farm wine, smoked fish, wooden crate, wooden toys and fuel pellets.
 
+Since 1.2.0 there are eight more production buildings with base-game goods (at most 11 recipes each):
+
+| Building | Price | What it does |
+|---|---|---|
+| Baustoffproduktion (klein) – building materials | 72,000 | cement, bricks, roof plates from stone; beams and prefab walls from wood goods |
+| Milchprodukte-Produktion – dairy | 62,000 | butter, cheese, mozzarella, chocolate, bottled milk |
+| Holzwarenproduktion – wood products | 59,000 | boards, planks, beams, furniture, barrels, buckets, bathtubs, carton and paper |
+| Wollprodukte-Produktion (mittel) – wool products | 78,000 | fabric, rope, clothes |
+| Nahrungsmittelproduktion – food | 83,000 | preserves, juice, raisins, soups, rice rolls, crisps, cereal |
+| Hofprodukteproduktion (klein) – farm supplies | 115,000 | fertilizer, liquid fertilizer, lime, mineral feed, seeds |
+| Bäckerei mit Mühle – bakery with mill | 62,000 | flour, bread, strawberry cake |
+| Ölmühle (klein) – oil mill | 59,000 | sunflower, canola, olive and rice oil |
+
 - Recipes of one building share its time: one recipe runs at full speed, two at half speed each.
 - Works on a dedicated server and in single player. All players need the same version.
 - Needs [FS25_ServerRules](https://github.com/VitaCuraHUB/FS25_ServerRules): it adds the recipes that use goods of other
@@ -29,7 +42,7 @@ malt, farm beer, farm spirit, farm wine, smoked fish, wooden crate, wooden toys 
 
 - The buildings and pallets use the models of the base game through `parentFile`. There are no game files in this repository.
 - `config/hofmarke.json` describes the buildings (base model, price, what they accept) and the goods, `config/rezepte.json`
-  the recipes. `tools/baue.py` writes the building, pallet, fill type and text files from both.
+  the recipes (`config/rezepte-ersatz.json` holds those of the eight buildings added in 1.2.0 and is edited by hand). `tools/baue.py` writes the building, pallet, fill type and text files from both.
 - Build and test: `powershell -ExecutionPolicy Bypass -File tools\build.ps1` (runs `tests/pruefe.py`; needs the installed
   game for the base models).
 - Ids, file names and names of goods never change once released: savegames refer to them.

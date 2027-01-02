@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/brandless/productionPointsGeneric/cerealFactory/cerealFactory.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_muehlenbaeckerei"/>
+            <set path="placeable.storeData.price" value="62000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_muehlenbaeckerei"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(3)"/>
+            <remove path="placeable.productionPoint.productions.production(2)"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(7)"/>
+            <remove path="placeable.productionPoint.storage.capacity(6)"/>
+            <remove path="placeable.productionPoint.storage.capacity(5)"/>
+            <remove path="placeable.productionPoint.storage.capacity(4)"/>
+            <remove path="placeable.productionPoint.storage.capacity(3)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <remove path="placeable.productionPoint.productions.production(0).inputs.input(3)"/>
+            <remove path="placeable.productionPoint.productions.production(0).inputs.input(2)"/>
+            <remove path="placeable.productionPoint.productions.production(0).inputs.input(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="WHEAT"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="74000"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="62500"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="BARLEY"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="81000"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="OAT"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="69500"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="SORGHUM"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="78500"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#fillType" value="RICELONGGRAIN"/>
+            <set path="placeable.productionPoint.storage.capacity(5)#capacity" value="58500"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#fillType" value="RICEFLOUR"/>
+            <set path="placeable.productionPoint.storage.capacity(6)#capacity" value="55500"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#fillType" value="RICE"/>
+            <set path="placeable.productionPoint.storage.capacity(7)#capacity" value="39500"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#fillType" value="BREAD"/>
+            <set path="placeable.productionPoint.storage.capacity(8)#capacity" value="30000"/>
+            <set path="placeable.productionPoint.storage.capacity(9)#fillType" value="SUGAR"/>
+            <set path="placeable.productionPoint.storage.capacity(9)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(10)#fillType" value="MILK_BOTTLED"/>
+            <set path="placeable.productionPoint.storage.capacity(10)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(11)#fillType" value="EGG"/>
+            <set path="placeable.productionPoint.storage.capacity(11)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(12)#fillType" value="BUTTER"/>
+            <set path="placeable.productionPoint.storage.capacity(12)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.storage.capacity(13)#fillType" value="STRAWBERRY"/>
+            <set path="placeable.productionPoint.storage.capacity(13)#capacity" value="7500"/>
+            <set path="placeable.productionPoint.storage.capacity(14)#fillType" value="CAKE"/>
+            <set path="placeable.productionPoint.storage.capacity(14)#capacity" value="10000"/>
+            <set path="placeable.productionPoint.sellingStation.unloadTrigger#fillTypes" value="WHEAT BARLEY OAT SORGHUM RICELONGGRAIN RICE"/>
+            <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="FLOUR RICEFLOUR SUGAR MILK_BOTTLED EGG BUTTER STRAWBERRY"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_e_muehlenbaeckerei_mehl_weizen"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_mehl_weizen"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="3.84"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="6.7"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="WHEAT"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="156.3"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_e_muehlenbaeckerei_mehl_gerste"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_mehl_gerste"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="4.21"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="6.2"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="BARLEY"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="200"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="140.6"/>
+            <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_e_muehlenbaeckerei_mehl_hafer"/>
+            <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_mehl_hafer"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="4.82"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="5.8"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="OAT"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="150"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="156.1"/>
+            <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_e_muehlenbaeckerei_mehl_hirse"/>
+            <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_mehl_hirse"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="5.45"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="6.1"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="SORGHUM"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="150"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="130.9"/>
+            <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_e_muehlenbaeckerei_reismehl"/>
+            <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_reismehl"/>
+            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="4.04"/>
+            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="6.2"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#fillType" value="RICELONGGRAIN"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#amount" value="150"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="RICEFLOUR"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="126.7"/>
+            <set path="placeable.productionPoint.productions.production(5)#id" value="srx_hm_e_muehlenbaeckerei_reismehl_reis"/>
+            <set path="placeable.productionPoint.productions.production(5)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(5)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_reismehl_reis"/>
+            <set path="placeable.productionPoint.productions.production(5)#cyclesPerHour" value="4.08"/>
+            <set path="placeable.productionPoint.productions.production(5)#costsPerActiveHour" value="5.8"/>
+            <set path="placeable.productionPoint.productions.production(5).inputs.input(0)#fillType" value="RICE"/>
+            <set path="placeable.productionPoint.productions.production(5).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#fillType" value="RICEFLOUR"/>
+            <set path="placeable.productionPoint.productions.production(5).outputs.output(0)#amount" value="157.1"/>
+            <set path="placeable.productionPoint.productions.production(6)#id" value="srx_hm_e_muehlenbaeckerei_brot"/>
+            <set path="placeable.productionPoint.productions.production(6)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(6)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_brot"/>
+            <set path="placeable.productionPoint.productions.production(6)#cyclesPerHour" value="6.46"/>
+            <set path="placeable.productionPoint.productions.production(6)#costsPerActiveHour" value="7.7"/>
+            <set path="placeable.productionPoint.productions.production(6).inputs.input(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(6).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(6).outputs.output(0)#fillType" value="BREAD"/>
+            <set path="placeable.productionPoint.productions.production(6).outputs.output(0)#amount" value="58.5"/>
+            <set path="placeable.productionPoint.productions.production(7)#id" value="srx_hm_e_muehlenbaeckerei_reisbrot"/>
+            <set path="placeable.productionPoint.productions.production(7)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(7)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_reisbrot"/>
+            <set path="placeable.productionPoint.productions.production(7)#cyclesPerHour" value="7.17"/>
+            <set path="placeable.productionPoint.productions.production(7)#costsPerActiveHour" value="6.8"/>
+            <set path="placeable.productionPoint.productions.production(7).inputs.input(0)#fillType" value="RICEFLOUR"/>
+            <set path="placeable.productionPoint.productions.production(7).inputs.input(0)#amount" value="80"/>
+            <set path="placeable.productionPoint.productions.production(7).outputs.output(0)#fillType" value="BREAD"/>
+            <set path="placeable.productionPoint.productions.production(7).outputs.output(0)#amount" value="57.4"/>
+            <set path="placeable.productionPoint.productions.production(8)#id" value="srx_hm_e_muehlenbaeckerei_torte"/>
+            <set path="placeable.productionPoint.productions.production(8)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(8)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_torte"/>
+            <set path="placeable.productionPoint.productions.production(8)#cyclesPerHour" value="3.66"/>
+            <set path="placeable.productionPoint.productions.production(8)#costsPerActiveHour" value="8"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(0)#fillType" value="FLOUR"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(0)#amount" value="20"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(1)#fillType" value="SUGAR"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(1)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(2)#fillType" value="MILK_BOTTLED"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(2)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(3)#fillType" value="EGG"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(3)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(4)#fillType" value="BUTTER"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(4)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(5)#fillType" value="STRAWBERRY"/>
+            <set path="placeable.productionPoint.productions.production(8).inputs.input(5)#amount" value="20"/>
+            <set path="placeable.productionPoint.productions.production(8).outputs.output(0)#fillType" value="CAKE"/>
+            <set path="placeable.productionPoint.productions.production(8).outputs.output(0)#amount" value="37.4"/>
+            <set path="placeable.productionPoint.productions.production(9)#id" value="srx_hm_e_muehlenbaeckerei_reistorte"/>
+            <set path="placeable.productionPoint.productions.production(9)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(9)#params" value="$l10n_hm_line_srx_hm_e_muehlenbaeckerei_reistorte"/>
+            <set path="placeable.productionPoint.productions.production(9)#cyclesPerHour" value="3.67"/>
+            <set path="placeable.productionPoint.productions.production(9)#costsPerActiveHour" value="8"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(0)#fillType" value="RICEFLOUR"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(0)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(1)#fillType" value="SUGAR"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(1)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(2)#fillType" value="MILK_BOTTLED"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(2)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(3)#fillType" value="EGG"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(3)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(4)#fillType" value="BUTTER"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(4)#amount" value="15"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(5)#fillType" value="STRAWBERRY"/>
+            <set path="placeable.productionPoint.productions.production(9).inputs.input(5)#amount" value="20"/>
+            <set path="placeable.productionPoint.productions.production(9).outputs.output(0)#fillType" value="CAKE"/>
+            <set path="placeable.productionPoint.productions.production(9).outputs.output(0)#amount" value="37.3"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_muehlenbaeckerei</name>
+        <functions>
+            <function>$l10n_hm_function_muehlenbaeckerei</function>
+        </functions>
+        <image>$data/placeables/brandless/productionPointsGeneric/cerealFactory/store_cerealFactory.png</image>
+        <price>62000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

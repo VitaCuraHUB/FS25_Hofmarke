@@ -1,14 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <l10n>
     <texts>
+        <text name="hm_building_baustoffwerk" text="Baustoffproduktion (klein)"/>
         <text name="hm_building_futterkueche" text="Futterküche"/>
         <text name="hm_building_gartenkueche" text="Gartenküche"/>
         <text name="hm_building_hofbrauerei" text="Hofbrauerei und Brennerei"/>
         <text name="hm_building_hofkueche" text="Hofküche"/>
         <text name="hm_building_hofladen" text="Hofladen"/>
+        <text name="hm_building_hofwerk" text="Hofprodukteproduktion (klein)"/>
+        <text name="hm_building_holzwerk" text="Holzwarenproduktion"/>
+        <text name="hm_building_milchwerk" text="Milchprodukte-Produktion"/>
+        <text name="hm_building_muehlenbaeckerei" text="Bäckerei mit Mühle"/>
+        <text name="hm_building_nahrungswerk" text="Nahrungsmittelproduktion"/>
+        <text name="hm_building_oelmuehle" text="Ölmühle (klein)"/>
         <text name="hm_building_packstube" text="Packstube"/>
         <text name="hm_building_reifekeller" text="Reifekeller"/>
         <text name="hm_building_webstube" text="Webstube"/>
+        <text name="hm_building_wollwerk" text="Wollprodukte-Produktion (mittel)"/>
         <text name="hm_fillType_cellarcheese" text="Kellerkäse"/>
         <text name="hm_fillType_crate" text="Spankiste"/>
         <text name="hm_fillType_farmbasket" text="Hofkorb"/>
@@ -23,16 +31,90 @@
         <text name="hm_fillType_wine" text="Hofwein"/>
         <text name="hm_fillType_woodtoy" text="Holzspielzeug"/>
         <text name="hm_fillType_woolblanket" text="Wolldecke"/>
+        <text name="hm_function_baustoffwerk" text="Macht aus Steinen Zement, Ziegel und Dachplatten, aus Holzware Balken und Wände. Kippt Steine ab oder bringt Paletten."/>
         <text name="hm_function_futterkueche" text="Mischt Futter und Saatgut aus eurem Getreide. Kippt Körner ab; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_gartenkueche" text="Kocht Suppen, Salate und Fertiges aus eurem Gemüse. Kippt Wurzelgemüse ab; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_hofbrauerei" text="Braut Bier und brennt Feines aus Korn, Kartoffeln und Obst. Kippt ab, holt volle Fässer; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_hofkueche" text="Backt Kuchen, belegt Brote und macht Knabberzeug aus eurer Ernte. Bringt Mehl, Eier und Gemüse; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_hofladen" text="Verkauft eure Hofprodukte direkt am Hof. Paletten abstellen, und für Spezialitäten gibt es etwas mehr."/>
+        <text name="hm_function_hofwerk" text="Macht Dünger, Kalk, Mineralfutter und Saatgut aus dem, was auf dem Hof anfällt. Kippt alles an der Grube ab, auch aus dem Fass."/>
+        <text name="hm_function_holzwerk" text="Macht aus Holz Bretter, Balken, Möbel, Fässer und Papierrollen. Legt Stämme ab oder bringt Bretter und Dielen auf Paletten."/>
+        <text name="hm_function_milchwerk" text="Macht aus Kuh-, Ziegen- und Büffelmilch Butter, Käse, Schokolade und Flaschenmilch. Liefert Milch im Tankwagen, Zucker auf Paletten."/>
+        <text name="hm_function_muehlenbaeckerei" text="Mahlt Mehl aus eurem Korn und backt Brot und Erdbeertorte. Kippt Körner ab und bringt die Backzutaten auf Paletten."/>
+        <text name="hm_function_nahrungswerk" text="Macht aus Obst, Gemüse und Korn Konserven, Saft, Chips und Müsli. Kippt lose Ernte ab und bringt Kleinzeug auf Paletten."/>
+        <text name="hm_function_oelmuehle" text="Presst Öl aus Sonnenblumen, Raps, Oliven und Reis. Kippt die Ernte an der Grube ab."/>
         <text name="hm_function_packstube" text="Packt eure Hofprodukte in schöne Körbe und Kisten. Stellt die Paletten hin; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_reifekeller" text="Lasst Käse und Wein in Ruhe reifen, bis sie richtig gut sind. Stellt die Ware hinein; laufende Rezepte teilen sich die Zeit."/>
         <text name="hm_function_webstube" text="Webt aus Wolle, Stoff und Stroh Decken, Kleidung und Seile. Bringt Paletten oder Ballen; laufende Rezepte teilen sich die Zeit."/>
+        <text name="hm_function_wollwerk" text="Macht aus Wolle und Baumwolle Stoff, Seile und Kleidung. Bringt Paletten oder Ballen."/>
         <text name="hm_line_srx_hm_braumalz" text="+ Braumalz"/>
         <text name="hm_line_srx_hm_butterkuchen" text="+ Butterkuchen vom Blech"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_balken" text="+ Holzbalken aus Brettern"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_dachplatten" text="+ Dachplatten"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_fertigwand" text="+ Fertigwand mit Zement"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_zement" text="+ Zement"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_ziegel" text="+ Zementziegel"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_gaerrest" text="+ Dünger aus Gärresten"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_guelle" text="+ Dünger aus Gülle"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_mist" text="+ Dünger aus Mist"/>
+        <text name="hm_line_srx_hm_e_hofwerk_fluessigduenger" text="+ Flüssigdünger"/>
+        <text name="hm_line_srx_hm_e_hofwerk_kalk" text="+ Kalk aus Steinen"/>
+        <text name="hm_line_srx_hm_e_hofwerk_mineralfutter" text="+ Mineralfutter"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_gerste" text="+ Saatgut aus Gerste"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_mais" text="+ Saatgut aus Mais"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_weizen" text="+ Saatgut aus Weizen"/>
+        <text name="hm_line_srx_hm_e_holzwerk_balken" text="+ Holzbalken"/>
+        <text name="hm_line_srx_hm_e_holzwerk_bretter" text="+ Bretter"/>
+        <text name="hm_line_srx_hm_e_holzwerk_dielen" text="+ Bauholz (Dielen)"/>
+        <text name="hm_line_srx_hm_e_holzwerk_eimer" text="+ Eimer"/>
+        <text name="hm_line_srx_hm_e_holzwerk_faesser" text="+ Fässer"/>
+        <text name="hm_line_srx_hm_e_holzwerk_fertigwand" text="+ Fertigwand aus Holz"/>
+        <text name="hm_line_srx_hm_e_holzwerk_karton" text="+ Kartonrollen"/>
+        <text name="hm_line_srx_hm_e_holzwerk_moebel_bretter" text="+ Möbel aus Brettern"/>
+        <text name="hm_line_srx_hm_e_holzwerk_moebel_holz" text="+ Möbel aus Stammholz"/>
+        <text name="hm_line_srx_hm_e_holzwerk_papier" text="+ Papierrollen"/>
+        <text name="hm_line_srx_hm_e_holzwerk_zuber" text="+ Badezuber"/>
+        <text name="hm_line_srx_hm_e_milchwerk_bueffelbutter" text="+ Büffelbutter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_bueffelmilch" text="+ Büffelmilch in Flaschen"/>
+        <text name="hm_line_srx_hm_e_milchwerk_butter" text="+ Butter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_flaschenmilch" text="+ Milch in Flaschen"/>
+        <text name="hm_line_srx_hm_e_milchwerk_kaese" text="+ Käse"/>
+        <text name="hm_line_srx_hm_e_milchwerk_mozzarella" text="+ Büffelmozzarella"/>
+        <text name="hm_line_srx_hm_e_milchwerk_schokolade" text="+ Schokolade"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenbutter" text="+ Ziegenbutter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenkaese" text="+ Ziegenkäse"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenmilch" text="+ Ziegenmilch in Flaschen"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_brot" text="+ Brot"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_gerste" text="+ Mehl aus Gerste"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_hafer" text="+ Mehl aus Hafer"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_hirse" text="+ Mehl aus Hirse"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_weizen" text="+ Mehl aus Weizen"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reisbrot" text="+ Brot aus Reismehl"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reismehl" text="+ Reismehl aus Langkornreis"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reismehl_reis" text="+ Reismehl aus Reis"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reistorte" text="+ Erdbeertorte mit Reismehl"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_torte" text="+ Erdbeertorte"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_bohnen" text="+ Bohnen im Glas"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_chips" text="+ Kartoffelchips"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_dosensuppe" text="+ Gemischte Dosensuppe"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_erbsen" text="+ Dosenerbsen"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_karotten" text="+ Eingelegte Karotten"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_kimchi" text="+ Fermentierter Chinakohl"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_muesli" text="+ Müsli mit Rosinen"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_nudelsuppe" text="+ Nudelsuppe"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_reisrollen" text="+ Reisröllchen"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_rosinen" text="+ Rosinen"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_traubensaft" text="+ Traubensaft"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_olivenoel" text="+ Olivenöl"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_rapsoel" text="+ Rapsöl"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_reisoel" text="+ Reisöl aus Langkornreis"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_reisoel_reis" text="+ Reisöl aus Reis"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_sonnenblumenoel" text="+ Sonnenblumenöl"/>
+        <text name="hm_line_srx_hm_e_wollwerk_kleidung" text="+ Kleidung"/>
+        <text name="hm_line_srx_hm_e_wollwerk_seil_baumwolle" text="+ Seile aus Baumwolle"/>
+        <text name="hm_line_srx_hm_e_wollwerk_seil_wolle" text="+ Seile aus Wolle"/>
+        <text name="hm_line_srx_hm_e_wollwerk_stoff_baumwolle" text="+ Stoff aus Baumwolle"/>
+        <text name="hm_line_srx_hm_e_wollwerk_stoff_wolle" text="+ Stoff aus Wolle"/>
         <text name="hm_line_srx_hm_handmuehle" text="+ Mehl von der Handmühle"/>
         <text name="hm_line_srx_hm_hirsemalz" text="+ Hirsemalz (Braumalz)"/>
         <text name="hm_line_srx_hm_hofbier" text="+ Hofbier"/>

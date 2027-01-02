@@ -1,14 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <l10n>
     <texts>
+        <text name="hm_building_baustoffwerk" text="Building materials (small)"/>
         <text name="hm_building_futterkueche" text="Feed kitchen"/>
         <text name="hm_building_gartenkueche" text="Garden kitchen"/>
         <text name="hm_building_hofbrauerei" text="Brewery and distillery"/>
         <text name="hm_building_hofkueche" text="Farm kitchen"/>
         <text name="hm_building_hofladen" text="Farm shop"/>
+        <text name="hm_building_hofwerk" text="Farm supplies (small)"/>
+        <text name="hm_building_holzwerk" text="Wood products"/>
+        <text name="hm_building_milchwerk" text="Dairy products"/>
+        <text name="hm_building_muehlenbaeckerei" text="Bakery with mill"/>
+        <text name="hm_building_nahrungswerk" text="Food production"/>
+        <text name="hm_building_oelmuehle" text="Oil mill (small)"/>
         <text name="hm_building_packstube" text="Packing room"/>
         <text name="hm_building_reifekeller" text="Maturing cellar"/>
         <text name="hm_building_webstube" text="Weaving room"/>
+        <text name="hm_building_wollwerk" text="Wool products (medium)"/>
         <text name="hm_fillType_cellarcheese" text="Cellar cheese"/>
         <text name="hm_fillType_crate" text="Wooden crate"/>
         <text name="hm_fillType_farmbasket" text="Farm basket"/>
@@ -23,16 +31,90 @@
         <text name="hm_fillType_wine" text="Farm wine"/>
         <text name="hm_fillType_woodtoy" text="Wooden toys"/>
         <text name="hm_fillType_woolblanket" text="Wool blanket"/>
+        <text name="hm_function_baustoffwerk" text="Turns stones into cement, bricks and roof plates, and wood goods into beams and walls. Tip in stones or bring pallets."/>
         <text name="hm_function_futterkueche" text="Mix feed and seeds from your grain. Tip in kernels; running recipes share the time."/>
         <text name="hm_function_gartenkueche" text="Cook soups, salads and ready meals from your vegetables. Tip in root crops; running recipes share the time."/>
         <text name="hm_function_hofbrauerei" text="Brew beer and distil fine spirits from grain, potatoes and fruit. Tip it in, collect full kegs; running recipes share the time."/>
         <text name="hm_function_hofkueche" text="Bake cakes, make sandwiches and snacks from your harvest. Bring flour, eggs and vegetables; running recipes share the time."/>
         <text name="hm_function_hofladen" text="Sell your farm products right at home. Drop off pallets and get a bit more for your specialities."/>
+        <text name="hm_function_hofwerk" text="Makes fertilizer, lime, mineral feed and seeds from what your farm has. Tip everything into the pit, liquids from a tanker too."/>
+        <text name="hm_function_holzwerk" text="Turns wood into boards, beams, furniture, barrels and paper rolls. Drop off logs or bring boards and planks on pallets."/>
+        <text name="hm_function_milchwerk" text="Turns cow, goat and buffalo milk into butter, cheese, chocolate and bottled milk. Bring milk by tanker and sugar on pallets."/>
+        <text name="hm_function_muehlenbaeckerei" text="Mills flour from your grain and bakes bread and strawberry cake. Tip in grain and bring the baking goods on pallets."/>
+        <text name="hm_function_nahrungswerk" text="Turns fruit, vegetables and grain into preserves, juice, crisps and cereal. Tip in loose crops and bring the rest on pallets."/>
+        <text name="hm_function_oelmuehle" text="Presses oil from sunflowers, canola, olives and rice. Tip your harvest into the pit."/>
         <text name="hm_function_packstube" text="Pack your farm products into fine baskets and crates. Drop off the pallets; running recipes share the time."/>
         <text name="hm_function_reifekeller" text="Let cheese and wine mature until they are really good. Put your goods inside; running recipes share the time."/>
         <text name="hm_function_webstube" text="Weave blankets, clothes and rope from wool, fabric and straw. Bring pallets or bales; running recipes share the time."/>
+        <text name="hm_function_wollwerk" text="Turns wool and cotton into fabric, rope and clothes. Bring pallets or bales."/>
         <text name="hm_line_srx_hm_braumalz" text="+ Brewing malt"/>
         <text name="hm_line_srx_hm_butterkuchen" text="+ Farm butter cake"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_balken" text="+ Wooden beams from planks"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_dachplatten" text="+ Roof plates"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_fertigwand" text="+ Prefab wall with cement"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_zement" text="+ Cement"/>
+        <text name="hm_line_srx_hm_e_baustoffwerk_ziegel" text="+ Cement bricks"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_gaerrest" text="+ Fertilizer from digestate"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_guelle" text="+ Fertilizer from slurry"/>
+        <text name="hm_line_srx_hm_e_hofwerk_duenger_mist" text="+ Fertilizer from manure"/>
+        <text name="hm_line_srx_hm_e_hofwerk_fluessigduenger" text="+ Liquid fertilizer"/>
+        <text name="hm_line_srx_hm_e_hofwerk_kalk" text="+ Lime from stones"/>
+        <text name="hm_line_srx_hm_e_hofwerk_mineralfutter" text="+ Mineral feed"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_gerste" text="+ Seeds from barley"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_mais" text="+ Seeds from maize"/>
+        <text name="hm_line_srx_hm_e_hofwerk_saat_weizen" text="+ Seeds from wheat"/>
+        <text name="hm_line_srx_hm_e_holzwerk_balken" text="+ Wooden beams"/>
+        <text name="hm_line_srx_hm_e_holzwerk_bretter" text="+ Boards"/>
+        <text name="hm_line_srx_hm_e_holzwerk_dielen" text="+ Planks"/>
+        <text name="hm_line_srx_hm_e_holzwerk_eimer" text="+ Buckets"/>
+        <text name="hm_line_srx_hm_e_holzwerk_faesser" text="+ Barrels"/>
+        <text name="hm_line_srx_hm_e_holzwerk_fertigwand" text="+ Wooden prefab wall"/>
+        <text name="hm_line_srx_hm_e_holzwerk_karton" text="+ Carton rolls"/>
+        <text name="hm_line_srx_hm_e_holzwerk_moebel_bretter" text="+ Furniture from boards"/>
+        <text name="hm_line_srx_hm_e_holzwerk_moebel_holz" text="+ Furniture from logs"/>
+        <text name="hm_line_srx_hm_e_holzwerk_papier" text="+ Paper rolls"/>
+        <text name="hm_line_srx_hm_e_holzwerk_zuber" text="+ Bathtubs"/>
+        <text name="hm_line_srx_hm_e_milchwerk_bueffelbutter" text="+ Buffalo butter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_bueffelmilch" text="+ Bottled buffalo milk"/>
+        <text name="hm_line_srx_hm_e_milchwerk_butter" text="+ Butter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_flaschenmilch" text="+ Bottled milk"/>
+        <text name="hm_line_srx_hm_e_milchwerk_kaese" text="+ Cheese"/>
+        <text name="hm_line_srx_hm_e_milchwerk_mozzarella" text="+ Buffalo mozzarella"/>
+        <text name="hm_line_srx_hm_e_milchwerk_schokolade" text="+ Chocolate"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenbutter" text="+ Goat butter"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenkaese" text="+ Goat cheese"/>
+        <text name="hm_line_srx_hm_e_milchwerk_ziegenmilch" text="+ Bottled goat milk"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_brot" text="+ Bread"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_gerste" text="+ Flour from barley"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_hafer" text="+ Flour from oats"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_hirse" text="+ Flour from sorghum"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_mehl_weizen" text="+ Flour from wheat"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reisbrot" text="+ Bread from rice flour"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reismehl" text="+ Rice flour from long grain"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reismehl_reis" text="+ Rice flour from rice"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_reistorte" text="+ Strawberry cake, rice flour"/>
+        <text name="hm_line_srx_hm_e_muehlenbaeckerei_torte" text="+ Strawberry cake"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_bohnen" text="+ Jarred green beans"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_chips" text="+ Potato crisps"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_dosensuppe" text="+ Mixed vegetable soup cans"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_erbsen" text="+ Canned peas"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_karotten" text="+ Preserved carrots"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_kimchi" text="+ Fermented napa cabbage"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_muesli" text="+ Cereal with raisins"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_nudelsuppe" text="+ Noodle soup"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_reisrollen" text="+ Rice rolls"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_rosinen" text="+ Raisins"/>
+        <text name="hm_line_srx_hm_e_nahrungswerk_traubensaft" text="+ Grape juice"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_olivenoel" text="+ Olive oil"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_rapsoel" text="+ Canola oil"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_reisoel" text="+ Rice oil from long grain"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_reisoel_reis" text="+ Rice oil from rice"/>
+        <text name="hm_line_srx_hm_e_oelmuehle_sonnenblumenoel" text="+ Sunflower oil"/>
+        <text name="hm_line_srx_hm_e_wollwerk_kleidung" text="+ Clothes"/>
+        <text name="hm_line_srx_hm_e_wollwerk_seil_baumwolle" text="+ Rope from cotton"/>
+        <text name="hm_line_srx_hm_e_wollwerk_seil_wolle" text="+ Rope from wool"/>
+        <text name="hm_line_srx_hm_e_wollwerk_stoff_baumwolle" text="+ Fabric from cotton"/>
+        <text name="hm_line_srx_hm_e_wollwerk_stoff_wolle" text="+ Fabric from wool"/>
         <text name="hm_line_srx_hm_handmuehle" text="+ Hand mill flour"/>
         <text name="hm_line_srx_hm_hirsemalz" text="+ Sorghum malt"/>
         <text name="hm_line_srx_hm_hofbier" text="+ Farm beer"/>

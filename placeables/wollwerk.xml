@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint">
+    <parentFile xmlFilename="$data/placeables/mapEU/spinnery/spinneryPlaceable.xml">
+        <attributes>
+            <set path="placeable.storeData.name" value="$l10n_hm_building_wollwerk"/>
+            <set path="placeable.storeData.price" value="78000"/>
+            <set path="placeable.storeData.functions.function" value="$l10n_hm_function_wollwerk"/>
+            <set path="placeable.storeData.showInStore" value="true"/>
+            <set path="placeable.storeData.canBeSold" value="true"/>
+            <remove path="placeable.productionPoint.productions.production(1)"/>
+            <remove path="placeable.productionPoint.storage.capacity(2)"/>
+            <remove path="placeable.productionPoint.storage.capacity(1)"/>
+            <set path="placeable.productionPoint.productions#sharedThroughputCapacity" value="true"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#fillType" value="WOOL"/>
+            <set path="placeable.productionPoint.storage.capacity(0)#capacity" value="51000"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#fillType" value="FABRIC"/>
+            <set path="placeable.productionPoint.storage.capacity(1)#capacity" value="15000"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#fillType" value="COTTON"/>
+            <set path="placeable.productionPoint.storage.capacity(2)#capacity" value="48500"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#fillType" value="ROPE"/>
+            <set path="placeable.productionPoint.storage.capacity(3)#capacity" value="9500"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#fillType" value="CLOTHES"/>
+            <set path="placeable.productionPoint.storage.capacity(4)#capacity" value="6000"/>
+            <set path="placeable.productionPoint.sellingStation.palletTrigger#fillTypes" value="WOOL COTTON FABRIC"/>
+            <set path="placeable.productionPoint.sellingStation.baleTrigger#fillTypes" value="WOOL COTTON"/>
+            <set path="placeable.productionPoint.productions.production(0)#id" value="srx_hm_e_wollwerk_stoff_wolle"/>
+            <set path="placeable.productionPoint.productions.production(0)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(0)#params" value="$l10n_hm_line_srx_hm_e_wollwerk_stoff_wolle"/>
+            <set path="placeable.productionPoint.productions.production(0)#cyclesPerHour" value="3.54"/>
+            <set path="placeable.productionPoint.productions.production(0)#costsPerActiveHour" value="8.6"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#fillType" value="WOOL"/>
+            <set path="placeable.productionPoint.productions.production(0).inputs.input(0)#amount" value="150"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#fillType" value="FABRIC"/>
+            <set path="placeable.productionPoint.productions.production(0).outputs.output(0)#amount" value="49.3"/>
+            <set path="placeable.productionPoint.productions.production(1)#id" value="srx_hm_e_wollwerk_stoff_baumwolle"/>
+            <set path="placeable.productionPoint.productions.production(1)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(1)#params" value="$l10n_hm_line_srx_hm_e_wollwerk_stoff_baumwolle"/>
+            <set path="placeable.productionPoint.productions.production(1)#cyclesPerHour" value="3.36"/>
+            <set path="placeable.productionPoint.productions.production(1)#costsPerActiveHour" value="8.1"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#fillType" value="COTTON"/>
+            <set path="placeable.productionPoint.productions.production(1).inputs.input(0)#amount" value="150"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#fillType" value="FABRIC"/>
+            <set path="placeable.productionPoint.productions.production(1).outputs.output(0)#amount" value="61"/>
+            <set path="placeable.productionPoint.productions.production(2)#id" value="srx_hm_e_wollwerk_seil_wolle"/>
+            <set path="placeable.productionPoint.productions.production(2)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(2)#params" value="$l10n_hm_line_srx_hm_e_wollwerk_seil_wolle"/>
+            <set path="placeable.productionPoint.productions.production(2)#cyclesPerHour" value="5.12"/>
+            <set path="placeable.productionPoint.productions.production(2)#costsPerActiveHour" value="7.2"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#fillType" value="WOOL"/>
+            <set path="placeable.productionPoint.productions.production(2).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#fillType" value="ROPE"/>
+            <set path="placeable.productionPoint.productions.production(2).outputs.output(0)#amount" value="25.1"/>
+            <set path="placeable.productionPoint.productions.production(3)#id" value="srx_hm_e_wollwerk_seil_baumwolle"/>
+            <set path="placeable.productionPoint.productions.production(3)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(3)#params" value="$l10n_hm_line_srx_hm_e_wollwerk_seil_baumwolle"/>
+            <set path="placeable.productionPoint.productions.production(3)#cyclesPerHour" value="3.18"/>
+            <set path="placeable.productionPoint.productions.production(3)#costsPerActiveHour" value="7.7"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#fillType" value="COTTON"/>
+            <set path="placeable.productionPoint.productions.production(3).inputs.input(0)#amount" value="100"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#fillType" value="ROPE"/>
+            <set path="placeable.productionPoint.productions.production(3).outputs.output(0)#amount" value="35.9"/>
+            <set path="placeable.productionPoint.productions.production(4)#id" value="srx_hm_e_wollwerk_kleidung"/>
+            <set path="placeable.productionPoint.productions.production(4)#name" value="%s"/>
+            <set path="placeable.productionPoint.productions.production(4)#params" value="$l10n_hm_line_srx_hm_e_wollwerk_kleidung"/>
+            <set path="placeable.productionPoint.productions.production(4)#cyclesPerHour" value="1.94"/>
+            <set path="placeable.productionPoint.productions.production(4)#costsPerActiveHour" value="10.1"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#fillType" value="FABRIC"/>
+            <set path="placeable.productionPoint.productions.production(4).inputs.input(0)#amount" value="60"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#fillType" value="CLOTHES"/>
+            <set path="placeable.productionPoint.productions.production(4).outputs.output(0)#amount" value="42.4"/>
+        </attributes>
+    </parentFile>
+    <storeData>
+        <name>$l10n_hm_building_wollwerk</name>
+        <functions>
+            <function>$l10n_hm_function_wollwerk</function>
+        </functions>
+        <image>$data/placeables/mapEU/spinnery/store_spinnery.png</image>
+        <price>78000</price>
+        <showInStore>true</showInStore>
+        <canBeSold>true</canBeSold>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>HOFMARKE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <vertexBufferMemoryUsage>0</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>0</indexBufferMemoryUsage>
+        <textureMemoryUsage>0</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+</placeable>

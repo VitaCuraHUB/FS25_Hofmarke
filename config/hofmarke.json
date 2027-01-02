@@ -1,10 +1,10 @@
 {
  "mod": {
-  "version": "1.1.0.0",
+  "version": "1.2.0.0",
   "de": "Hofmarke",
   "en": "Farm brand",
-  "de_text": "Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.",
-  "en_text": "Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.",
+  "de_text": "Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Acht weitere Produktionen stellen Baustoffe, Milch-, Holz- und Wollwaren, Lebensmittel, Hofbedarf, Backwaren und Öl her. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.",
+  "en_text": "Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Eight more production buildings make building materials, dairy, wood and wool goods, food, farm supplies, baked goods and oil. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.",
   "braucht": [
    "FS25_ServerRules"
   ]
@@ -390,6 +390,182 @@
      "FISH FIREWOOD CANOLAMEAL CORNGLUTENMEAL CHARCOAL HM_FARMBASKET HM_HONEYCAKE HM_WOOLBLANKET HM_CELLARCHEESE HM_FARMSNACK HM_FRESHWHEY HM_MALT HM_FARMBEER HM_SPIRIT HM_WINE HM_SMOKEDFISH HM_CRATE HM_WOODTOY HM_PELLETS"
     ]
    ]
+  },
+  {
+   "id": "baustoffwerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsSmall/cementFactory/cementFactory.xml",
+   "preis": 72000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Baustoffproduktion (klein)",
+   "en": "Building materials (small)",
+   "de_text": "Macht aus Steinen Zement, Ziegel und Dachplatten, aus Holzware Balken und Wände. Kippt Steine ab oder bringt Paletten.",
+   "en_text": "Turns stones into cement, bricks and roof plates, and wood goods into beams and walls. Tip in stones or bring pallets.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "STONE"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "PLANKS BOARDS CEMENT"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "milchwerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsGeneric/dairy/dairy.xml",
+   "preis": 62000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Milchprodukte-Produktion",
+   "en": "Dairy products",
+   "de_text": "Macht aus Kuh-, Ziegen- und Büffelmilch Butter, Käse, Schokolade und Flaschenmilch. Liefert Milch im Tankwagen, Zucker auf Paletten.",
+   "en_text": "Turns cow, goat and buffalo milk into butter, cheese, chocolate and bottled milk. Bring milk by tanker and sugar on pallets.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "MILK GOATMILK BUFFALOMILK"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "MILK GOATMILK BUFFALOMILK SUGAR"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "holzwerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsGeneric/carpentry/carpentry.xml",
+   "preis": 59000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Holzwarenproduktion",
+   "en": "Wood products",
+   "de_text": "Macht aus Holz Bretter, Balken, Möbel, Fässer und Papierrollen. Legt Stämme ab oder bringt Bretter und Dielen auf Paletten.",
+   "en_text": "Turns wood into boards, beams, furniture, barrels and paper rolls. Drop off logs or bring boards and planks on pallets.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "BOARDS PLANKS"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.woodTrigger#fillTypes",
+     "WOOD"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "wollwerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/mapEU/spinnery/spinneryPlaceable.xml",
+   "preis": 78000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Wollprodukte-Produktion (mittel)",
+   "en": "Wool products (medium)",
+   "de_text": "Macht aus Wolle und Baumwolle Stoff, Seile und Kleidung. Bringt Paletten oder Ballen.",
+   "en_text": "Turns wool and cotton into fabric, rope and clothes. Bring pallets or bales.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "WOOL COTTON FABRIC"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.baleTrigger#fillTypes",
+     "WOOL COTTON"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "nahrungswerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/mapEU/soupFactory/soupFactoryPlaceable.xml",
+   "preis": 83000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Nahrungsmittelproduktion",
+   "en": "Food production",
+   "de_text": "Macht aus Obst, Gemüse und Korn Konserven, Saft, Chips und Müsli. Kippt lose Ernte ab und bringt Kleinzeug auf Paletten.",
+   "en_text": "Turns fruit, vegetables and grain into preserves, juice, crisps and cereal. Tip in loose crops and bring the rest on pallets.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "GRAPE CARROT PARSNIP BEETROOT POTATO PEA GREENBEAN RICELONGGRAIN OAT MAIZE"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "NAPACABBAGE GARLIC SPRING_ONION CHILLI FLOUR EGG SUNFLOWER_OIL HONEY RAISINS"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "hofwerk",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsGeneric/grainMill/grainMill.xml",
+   "preis": 115000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Hofprodukteproduktion (klein)",
+   "en": "Farm supplies (small)",
+   "de_text": "Macht Dünger, Kalk, Mineralfutter und Saatgut aus dem, was auf dem Hof anfällt. Kippt alles an der Grube ab, auch aus dem Fass.",
+   "en_text": "Makes fertilizer, lime, mineral feed and seeds from what your farm has. Tip everything into the pit, liquids from a tanker too.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "MANURE LIME LIQUIDMANURE DIGESTATE FERTILIZER WATER STONE WHEAT SOYBEAN BARLEY MAIZE"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "muehlenbaeckerei",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsGeneric/cerealFactory/cerealFactory.xml",
+   "preis": 62000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Bäckerei mit Mühle",
+   "en": "Bakery with mill",
+   "de_text": "Mahlt Mehl aus eurem Korn und backt Brot und Erdbeertorte. Kippt Körner ab und bringt die Backzutaten auf Paletten.",
+   "en_text": "Mills flour from your grain and bakes bread and strawberry cake. Tip in grain and bring the baking goods on pallets.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "WHEAT BARLEY OAT SORGHUM RICELONGGRAIN RICE"
+    ],
+    [
+     "placeable.productionPoint.sellingStation.palletTrigger#fillTypes",
+     "FLOUR RICEFLOUR SUGAR MILK_BOTTLED EGG BUTTER STRAWBERRY"
+    ]
+   ],
+   "ersatz": true
+  },
+  {
+   "id": "oelmuehle",
+   "typ": "productionPoint",
+   "basis": "$data/placeables/brandless/productionPointsGeneric/oilMill/oilMill.xml",
+   "preis": 59000,
+   "kategorie": "productionPoints",
+   "reiter": "factories",
+   "de": "Ölmühle (klein)",
+   "en": "Oil mill (small)",
+   "de_text": "Presst Öl aus Sonnenblumen, Raps, Oliven und Reis. Kippt die Ernte an der Grube ab.",
+   "en_text": "Presses oil from sunflowers, canola, olives and rice. Tip your harvest into the pit.",
+   "setze": [
+    [
+     "placeable.productionPoint.sellingStation.unloadTrigger#fillTypes",
+     "SUNFLOWER CANOLA OLIVE RICELONGGRAIN RICE"
+    ]
+   ],
+   "ersatz": true
   }
  ],
  "sorten": [

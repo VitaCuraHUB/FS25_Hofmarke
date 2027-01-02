@@ -1,5 +1,5 @@
 # baue.py: erzeugt placeables/*.xml, pallets/*.xml, fillTypes.xml und l10n/*.xml aus config/hofmarke.json
-# Die Linien der eigenen Gebaeude kommen aus der Rezeptdatei (alle Zeilen mit mod = FS25_Hofmarke und weg = xml).
+# Die Linien der eigenen Gebaeude kommen aus den Rezeptdateien (alle Zeilen mit mod = FS25_Hofmarke und weg = xml).
 # Aufruf: python -I -X utf8 tools/baue.py [--rezepte <json> [--uebernimm]]   (Ausgabe ist wiederholbar gleich)
 import argparse, json, math, os, sys
 import xml.etree.ElementTree as ET
@@ -11,7 +11,9 @@ arg.add_argument('--rezepte', default=os.path.join(W, 'config', 'rezepte.json'),
 arg.add_argument('--uebernimm', action='store_true', help='Zeilen dieser Mod aus --rezepte nach config/rezepte.json kopieren')
 ARG = arg.parse_args()
 QUELLE = json.load(open(ARG.rezepte, encoding='utf8'))
-ALLE = [r for r in QUELLE if r.get('mod') == 'FS25_Hofmarke']
+# die Ersatzgebaeude haben ihre Zeilen in config/rezepte-ersatz.json: --uebernimm ruehrt diese Datei nie an
+ERSATZ = json.load(open(os.path.join(W, 'config', 'rezepte-ersatz.json'), encoding='utf8'))
+ALLE = [r for r in QUELLE if r.get('mod') == 'FS25_Hofmarke' and r['id'] not in {e['id'] for e in ERSATZ}] + ERSATZ
 # eigene Kopie: alle Zeilen dieser Mod und die, die anderswo eine unserer Sorten machen oder brauchen
 KOPIE = [r for r in QUELLE if r.get('mod') == 'FS25_Hofmarke' or any(w[0].startswith('HM_') for w in r['inputs'] + r['outputs'])]
 if ARG.uebernimm:
@@ -29,6 +31,26 @@ STUNDEN = 72    # so lange reicht ein volles Lager (wie lager() in scripts/hub/z
 def lager(menge, takt, art):
     v = max(menge * takt * STUNDEN, menge * 3, 10000 if art in ('Schuettgut', 'Tank') else 2000)
     return int(math.ceil(v / 500.0) * 500)
+def palette_liter(sorte):
+    # Fuellmenge der Grundspiel-Palette dieser Sorte
+    f = next(f for f in ET.parse(DATA + '/maps/maps_fillTypes.xml').getroot().iter('fillType') if f.get('name') == sorte)
+    if f.find('pallet') is None: return 0    # z. B. Baumwolle: kommt in Ballen
+    datei = f.find('pallet').get('filename')
+    while True:
+        r = ET.parse(datei.replace('$data', DATA)).getroot()
+        menge = [u.get('capacity') for u in r.iter('fillUnit') if u.get('capacity')]
+        if menge: return float(menge[0])
+        datei = r.find('parentFile').get('xmlFilename')
+def lager_ersatz(sorte, zeilen):
+    # Ersatzgebaeude: Zutaten fuer 4 Spieltage, Ausgaben fuer 3, mindestens eine uebliche Fuhre
+    v = 0
+    for l in zeilen:
+        for stunden, liste in ((96, l['inputs']), (72, l['outputs'])):
+            for f, m, art in liste:
+                if f != sorte: continue
+                fuhre = 6 * palette_liter(f) or 20000 if art == 'Palette' else 15000 if f.endswith('MILK') else 20000
+                v = max(v, m * l['cycles'] * stunden, fuhre)
+    return int(math.ceil(v / 500.0) * 500)
 def linien_von(g):
     # Zeilen dieses Gebaeudes: die eigenen Linien (Grundlinie zuerst) und alle, die fuers Lager zaehlen
     zeilen = [r for r in ALLE if r['file'] == 'fs25_hofmarke/placeables/%s.xml' % g['id']]
@@ -40,6 +62,19 @@ def bild_der_palette(datei):
     return ET.parse(datei.replace('$data', DATA)).getroot().findtext('storeData/image')
 def bild_des_gebaeudes(g):
     return g.get('bild') or ET.parse(g['basis'].replace('$data', DATA)).getroot().findtext('storeData/image')
+def ohne_dollar(basis):
+    # manche Vorlage nennt eine Datei ohne "$": im Grundspiel passt das, in einer Mod sucht das Spiel dann im Mod-Ordner (Deko der Tischlerei)
+    fund = []
+    def geh(el, pfad):
+        for n, v in el.attrib.items():
+            if v.startswith('data/'): fund.append((pfad + '#' + n, '$' + v))
+        if (el.text or '').strip().startswith('data/'): fund.append((pfad, '$' + el.text.strip()))
+        zahl_je = {}
+        for kind in el:
+            if not isinstance(kind.tag, str): continue
+            i = zahl_je.get(kind.tag, 0); zahl_je[kind.tag] = i + 1; geh(kind, '%s.%s(%d)' % (pfad, kind.tag, i))
+    geh(ET.parse(basis.replace('$data', DATA)).getroot(), 'placeable')
+    return fund
 def zahl(v): return ('%.4f' % v).rstrip('0').rstrip('.')
 def setz(path, wert): return '            <set path=%s value=%s/>\n' % (qa(path), qa(str(wert)))
 texte = {'de': {}, 'en': {}}
@@ -51,6 +86,7 @@ for g in S['gebaeude']:
     a = setz('placeable.storeData.name', name) + setz('placeable.storeData.price', g['preis']) + setz('placeable.storeData.functions.function', fkt)
     # manche Vorlagen stehen nur auf der Karte: nicht im Shop, nicht abreissbar, nicht verkaeuflich
     a += setz('placeable.storeData.showInStore', 'true') + setz('placeable.storeData.canBeSold', 'true')
+    a += ''.join(setz(p, w) for p, w in ohne_dollar(g['basis']) if not p.startswith('placeable.storeData'))
     if basis_anzahl(g['basis'], 'base/canBeDeleted'): a += setz('placeable.base.canBeDeleted', 'true')
     # Produktionsgebaeude: geerbte Linien und Lager bis auf Index 0 entfernen (von hinten; clearList leert zu viel, Probe P3), Rest setzen
     if g['typ'] == 'productionPoint':
@@ -72,6 +108,7 @@ for g in S['gebaeude']:
         for i, f in enumerate(sorten):
             q = 'placeable.productionPoint.storage.capacity(%d)' % i
             voll = max(lager(m, round(l['cycles'], 2), art) for l in alle for w, m, art in l['inputs'] + l['outputs'] if w == f)
+            if g.get('ersatz'): voll = lager_ersatz(f, alle)
             a += setz(q + '#fillType', f) + setz(q + '#capacity', voll)
         # Vorlagen mit festen Palettenplaetzen (Brauerei): jeder Platz nimmt unsere Palettenwaren
         plaetze = ET.parse(g['basis'].replace('$data', DATA)).getroot().findall('productionPoint/palletSpawner/spawnPlaces/spawnPlace')

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="114">
     <author>FS25_ServerRules contributors</author>
-    <version>1.1.0.0</version>
+    <version>1.2.0.0</version>
     <title>
         <en>Farm brand</en>
         <de>Hofmarke</de>
     </title>
     <description>
-        <en><![CDATA[Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.]]></en>
-        <de><![CDATA[Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.]]></de>
+        <en><![CDATA[Turn your harvest and animals into your own farm products: eight new buildings (farm kitchen, maturing cellar, brewery, weaving room, packing room, garden kitchen, feed kitchen and farm shop) and fourteen new goods. Eight more production buildings make building materials, dairy, wood and wool goods, food, farm supplies, baked goods and oil. Everything is optional, just pick what you fancy. Requires FS25_ServerRules.]]></en>
+        <de><![CDATA[Eure Ernte und euer Vieh werden zu eigenen Hofprodukten: Acht neue Gebäude mit Hofküche, Reifekeller, Brauerei, Webstube, Packstube, Gartenküche, Futterküche und Hofladen, dazu vierzehn neue Waren. Acht weitere Produktionen stellen Baustoffe, Milch-, Holz- und Wollwaren, Lebensmittel, Hofbedarf, Backwaren und Öl her. Alles ist freiwillig, ihr sucht euch aus, worauf ihr Lust habt. Braucht FS25_ServerRules.]]></de>
     </description>
     <iconFilename>icon_hofmarke.dds</iconFilename>
     <multiplayer supported="true"/>
@@ -26,6 +26,14 @@
         <storeItem xmlFilename="placeables/futterkueche.xml"/>
         <storeItem xmlFilename="placeables/hofbrauerei.xml"/>
         <storeItem xmlFilename="placeables/hofladen.xml"/>
+        <storeItem xmlFilename="placeables/baustoffwerk.xml"/>
+        <storeItem xmlFilename="placeables/milchwerk.xml"/>
+        <storeItem xmlFilename="placeables/holzwerk.xml"/>
+        <storeItem xmlFilename="placeables/wollwerk.xml"/>
+        <storeItem xmlFilename="placeables/nahrungswerk.xml"/>
+        <storeItem xmlFilename="placeables/hofwerk.xml"/>
+        <storeItem xmlFilename="placeables/muehlenbaeckerei.xml"/>
+        <storeItem xmlFilename="placeables/oelmuehle.xml"/>
         <storeItem xmlFilename="pallets/farmbasket.xml"/>
         <storeItem xmlFilename="pallets/honeycake.xml"/>
         <storeItem xmlFilename="pallets/woolblanket.xml"/>
